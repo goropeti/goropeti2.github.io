@@ -1,0 +1,192 @@
+{
+  "drivers": [
+    {
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 167712729.03122035
+    },
+    {
+      "driver": "Wildfire",
+      "tc_loss_ha": 151442727.44909796
+    },
+    {
+      "driver": "Logging",
+      "tc_loss_ha": 130814589.27501439
+    },
+    {
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 48541171.65523451
+    },
+    {
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 7225116.168942523
+    },
+    {
+      "driver": "Hard commodities",
+      "tc_loss_ha": 4649704.908882194
+    },
+    {
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 4486977.82114847
+    }
+  ],
+  "fire_trends": [
+    {
+      "year": 2001,
+      "tc_loss_ha": 2525364.7665826264
+    },
+    {
+      "year": 2002,
+      "tc_loss_ha": 4592959.058131501
+    },
+    {
+      "year": 2003,
+      "tc_loss_ha": 4550024.101822738
+    },
+    {
+      "year": 2004,
+      "tc_loss_ha": 5618169.9862047285
+    },
+    {
+      "year": 2005,
+      "tc_loss_ha": 3899384.786009416
+    },
+    {
+      "year": 2006,
+      "tc_loss_ha": 4162296.598954831
+    },
+    {
+      "year": 2007,
+      "tc_loss_ha": 3969673.942514193
+    },
+    {
+      "year": 2008,
+      "tc_loss_ha": 4288091.178954151
+    },
+    {
+      "year": 2009,
+      "tc_loss_ha": 2858587.8802734576
+    },
+    {
+      "year": 2010,
+      "tc_loss_ha": 3599439.285223585
+    },
+    {
+      "year": 2011,
+      "tc_loss_ha": 4218628.718169438
+    },
+    {
+      "year": 2012,
+      "tc_loss_ha": 6927539.9853802435
+    },
+    {
+      "year": 2013,
+      "tc_loss_ha": 7148201.094347695
+    },
+    {
+      "year": 2014,
+      "tc_loss_ha": 6444236.8267145
+    },
+    {
+      "year": 2015,
+      "tc_loss_ha": 5270016.25072931
+    },
+    {
+      "year": 2016,
+      "tc_loss_ha": 9059042.213514097
+    },
+    {
+      "year": 2017,
+      "tc_loss_ha": 7642519.820817357
+    },
+    {
+      "year": 2018,
+      "tc_loss_ha": 6349407.238643916
+    },
+    {
+      "year": 2019,
+      "tc_loss_ha": 7404449.641269218
+    },
+    {
+      "year": 2020,
+      "tc_loss_ha": 9106294.325036332
+    },
+    {
+      "year": 2021,
+      "tc_loss_ha": 9255838.586365014
+    },
+    {
+      "year": 2022,
+      "tc_loss_ha": 6724901.651876748
+    },
+    {
+      "year": 2023,
+      "tc_loss_ha": 11953027.502392903
+    },
+    {
+      "year": 2024,
+      "tc_loss_ha": 13874632.009169964
+    }
+  ],
+  "media_coverage": [
+    {
+      "month": "Jan",
+      "mentions": 1,
+      "top_headline": "Interior Department’s Office of Wildland Fire Awards $5 Million to Strengthen Local Governments’ Wildfire Response"
+    },
+    {
+      "month": "Feb",
+      "mentions": 7,
+      "top_headline": "The Official Website of Governor Phil Murphy"
+    },
+    {
+      "month": "Már",
+      "mentions": 3,
+      "top_headline": "As LA County sues Edison over deadly fire, is the state’s wildfire fund in jeopardy?"
+    },
+    {
+      "month": "Ápr",
+      "mentions": 9,
+      "top_headline": "Willis and The Nature Conservancy Launch First-of-its-Kind Wildfire Resilience Insurance"
+    },
+    {
+      "month": "Máj",
+      "mentions": 17,
+      "top_headline": "Wildfire at Avon Park Air Force Range contained to isolated area, no public threat"
+    },
+    {
+      "month": "Jún",
+      "mentions": 16,
+      "top_headline": "Predicting Wildfire Season"
+    },
+    {
+      "month": "Júl",
+      "mentions": 16,
+      "top_headline": "Overlooked climate-change danger: Wildfire smoke"
+    },
+    {
+      "month": "Aug",
+      "mentions": 12,
+      "top_headline": "Wildfire Partners Launches Multi-Family Wildfire Mitigation Rebate Pilot Program"
+    },
+    {
+      "month": "Szept",
+      "mentions": 7,
+      "top_headline": "Understanding the body’s response to wildfire smoke"
+    },
+    {
+      "month": "Okt",
+      "mentions": 3,
+      "top_headline": "WA officials take stock as wildfire season winds down"
+    },
+    {
+      "month": "Nov",
+      "mentions": 5,
+      "top_headline": "Loss and Letting Go: My L.A. Wildfire Experience"
+    },
+    {
+      "month": "Dec",
+      "mentions": 4,
+      "top_headline": "Commissioner Dahlkemper: New Jeffco Wildfire Resiliency Code"
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "id": 149494650,
+    "time_observed_at": "2016-04-10",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5978315577,
+    "lng": -83.8291305676,
+    "_year": 2016,
+    "_month": 4
+  },
+  {
+    "id": 4789856,
+    "time_observed_at": "2016-12-13T10:33:24-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5764689138,
+    "lng": -83.7513561464,
+    "_year": 2016,
+    "_month": 12
+  },
+  {
+    "id": 141293230,
+    "time_observed_at": "2019-01-16T13:17:09-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5759933333,
+    "lng": -83.7528797222,
+    "_year": 2019,
+    "_month": 1
+  },
+  {
+    "id": 141304809,
+    "time_observed_at": "2019-01-16T13:17:09-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5759933333,
+    "lng": -83.7528797222,
+    "_year": 2019,
+    "_month": 1
+  },
+  {
+    "id": 230603490,
+    "time_observed_at": "2020-03-19T11:00:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5537468713,
+    "lng": -83.7740271215,
+    "_year": 2020,
+    "_month": 3
+  },
+  {
+    "id": 88910549,
+    "time_observed_at": "2020-11-10T04:38:34+00:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.6006457995,
+    "lng": -83.7652071565,
+    "_year": 2020,
+    "_month": 11
+  },
+  {
+    "id": 199273111,
+    "time_observed_at": "2021-08-11T22:41:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.4725400474,
+    "lng": -83.7087868018,
+    "_year": 2021,
+    "_month": 8
+  },
+  {
+    "id": 252883500,
+    "time_observed_at": "2021-08-10T18:40:51-06:00",
+    "quality_grade": "casual",
+    "elevation": null,
+    "lat": 9.5666705,
+    "lng": -83.754536,
+    "_year": 2021,
+    "_month": 8
+  },
+  {
+    "id": 252883507,
+    "time_observed_at": "2021-08-10T22:09:45-06:00",
+    "quality_grade": "casual",
+    "elevation": null,
+    "lat": 9.6016939,
+    "lng": -83.763503,
+    "_year": 2021,
+    "_month": 8
+  },
+  {
+    "id": 115425043,
+    "time_observed_at": "2022-05-01T10:44:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5737760715,
+    "lng": -83.7530900862,
+    "_year": 2022,
+    "_month": 5
+  },
+  {
+    "id": 115463136,
+    "time_observed_at": "2022-05-01T10:45:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5666667,
+    "lng": -83.75,
+    "_year": 2022,
+    "_month": 5
+  },
+  {
+    "id": 117248343,
+    "time_observed_at": "2022-05-01T10:25:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5757033437,
+    "lng": -83.7534965399,
+    "_year": 2022,
+    "_month": 5
+  },
+  {
+    "id": 117376113,
+    "time_observed_at": "2022-05-16T12:15:55-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5654466715,
+    "lng": -83.7556,
+    "_year": 2022,
+    "_month": 5
+  },
+  {
+    "id": 128712771,
+    "time_observed_at": "2022-05-01T10:47:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5735813889,
+    "lng": -83.7563,
+    "_year": 2022,
+    "_month": 5
+  },
+  {
+    "id": 128712776,
+    "time_observed_at": "2022-05-01T11:20:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5753730556,
+    "lng": -83.754265,
+    "_year": 2022,
+    "_month": 5
+  },
+  {
+    "id": 147859800,
+    "time_observed_at": "2023-02-01T01:23:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5642321262,
+    "lng": -83.7551554913,
+    "_year": 2023,
+    "_month": 2
+  },
+  {
+    "id": 147866144,
+    "time_observed_at": "2023-02-01T14:29:09-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5654616667,
+    "lng": -83.7556533333,
+    "_year": 2023,
+    "_month": 2
+  },
+  {
+    "id": 199267822,
+    "time_observed_at": "2023-02-09T04:42:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.694224689,
+    "lng": -83.9093731263,
+    "_year": 2023,
+    "_month": 2
+  },
+  {
+    "id": 199267826,
+    "time_observed_at": "2023-02-09T06:01:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.7189411527,
+    "lng": -83.8339235859,
+    "_year": 2023,
+    "_month": 2
+  },
+  {
+    "id": 199267827,
+    "time_observed_at": "2023-02-09T06:11:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.7906880197,
+    "lng": -83.8048066703,
+    "_year": 2023,
+    "_month": 2
+  },
+  {
+    "id": 169455024,
+    "time_observed_at": "2023-05-19T10:03:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.7586467607,
+    "lng": -83.7828575812,
+    "_year": 2023,
+    "_month": 5
+  },
+  {
+    "id": 169455026,
+    "time_observed_at": "2023-05-19T10:20:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.7586467607,
+    "lng": -83.7828575812,
+    "_year": 2023,
+    "_month": 5
+  },
+  {
+    "id": 169455029,
+    "time_observed_at": "2023-05-19T10:56:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.7586467607,
+    "lng": -83.7828575812,
+    "_year": 2023,
+    "_month": 5
+  },
+  {
+    "id": 189225445,
+    "time_observed_at": "2023-06-28T08:06:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.6419521613,
+    "lng": -83.8428270012,
+    "_year": 2023,
+    "_month": 6
+  },
+  {
+    "id": 254474020,
+    "time_observed_at": "2023-10-25T14:41:47-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5412878269,
+    "lng": -83.6685230156,
+    "_year": 2023,
+    "_month": 10
+  },
+  {
+    "id": 254474209,
+    "time_observed_at": "2023-10-25T15:41:53-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.4620962272,
+    "lng": -83.6457427238,
+    "_year": 2023,
+    "_month": 10
+  },
+  {
+    "id": 193048155,
+    "time_observed_at": "2023-11-21T20:34:36-06:00",
+    "quality_grade": "needs_id",
+    "elevation": null,
+    "lat": 9.6773723769,
+    "lng": -83.8859367371,
+    "_year": 2023,
+    "_month": 11
+  },
+  {
+    "id": 193096334,
+    "time_observed_at": "2023-11-21T16:10:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5666663926,
+    "lng": -83.7500000373,
+    "_year": 2023,
+    "_month": 11
+  },
+  {
+    "id": 193159561,
+    "time_observed_at": "2023-11-21T16:16:57-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.760677,
+    "lng": -83.7844043,
+    "_year": 2023,
+    "_month": 11
+  },
+  {
+    "id": 195406196,
+    "time_observed_at": "2023-12-31T10:33:45-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5840083333,
+    "lng": -83.7636116667,
+    "_year": 2023,
+    "_month": 12
+  },
+  {
+    "id": 198411284,
+    "time_observed_at": "2023-12-31T11:37:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5832182777,
+    "lng": -83.762941562,
+    "_year": 2023,
+    "_month": 12
+  },
+  {
+    "id": 198663574,
+    "time_observed_at": "2023-12-31T10:31:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.584604155,
+    "lng": -83.7626062974,
+    "_year": 2023,
+    "_month": 12
+  },
+  {
+    "id": 196920852,
+    "time_observed_at": "2024-01-10T13:23:03-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5654216667,
+    "lng": -83.7556083333,
+    "_year": 2024,
+    "_month": 1
+  },
+  {
+    "id": 218522092,
+    "time_observed_at": "2024-01-10T13:21:59-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5654666667,
+    "lng": -83.7555783333,
+    "_year": 2024,
+    "_month": 1
+  },
+  {
+    "id": 229816349,
+    "time_observed_at": "2024-01-10T13:21:50-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5654533333,
+    "lng": -83.7556,
+    "_year": 2024,
+    "_month": 1
+  },
+  {
+    "id": 202931192,
+    "time_observed_at": "2024-03-16T15:47:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5590611749,
+    "lng": -83.7233347309,
+    "_year": 2024,
+    "_month": 3
+  },
+  {
+    "id": 224963377,
+    "time_observed_at": "2024-06-24T08:49:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5682699756,
+    "lng": -83.7545361903,
+    "_year": 2024,
+    "_month": 6
+  },
+  {
+    "id": 233850343,
+    "time_observed_at": "2024-07-29T12:51:50-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5738083333,
+    "lng": -83.7569116667,
+    "_year": 2024,
+    "_month": 7
+  },
+  {
+    "id": 235566932,
+    "time_observed_at": "2024-07-27T22:13:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.6442985,
+    "lng": -83.8503494,
+    "_year": 2024,
+    "_month": 7
+  },
+  {
+    "id": 256577995,
+    "time_observed_at": "2024-07-29T12:52:40-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5666663926,
+    "lng": -83.7500000373,
+    "_year": 2024,
+    "_month": 7
+  },
+  {
+    "id": 239117304,
+    "time_observed_at": "2024-08-27T06:36:16-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5901295463,
+    "lng": -83.7967217714,
+    "_year": 2024,
+    "_month": 8
+  },
+  {
+    "id": 249588027,
+    "time_observed_at": "2024-08-18T10:51:30-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.4111356185,
+    "lng": -83.6843786377,
+    "_year": 2024,
+    "_month": 8
+  },
+  {
+    "id": 241130394,
+    "time_observed_at": "2024-09-08T13:31:04-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5587464563,
+    "lng": -83.7541282922,
+    "_year": 2024,
+    "_month": 9
+  },
+  {
+    "id": 241130594,
+    "time_observed_at": "2024-09-08T13:13:35-06:00",
+    "quality_grade": "needs_id",
+    "elevation": null,
+    "lat": 9.5592767721,
+    "lng": -83.7551736832,
+    "_year": 2024,
+    "_month": 9
+  },
+  {
+    "id": 242922891,
+    "time_observed_at": "2024-09-03T10:22:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5623974218,
+    "lng": -83.7551028063,
+    "_year": 2024,
+    "_month": 9
+  },
+  {
+    "id": 246699018,
+    "time_observed_at": "2024-09-28T16:40:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5569915769,
+    "lng": -83.7541198728,
+    "_year": 2024,
+    "_month": 9
+  },
+  {
+    "id": 269249942,
+    "time_observed_at": "2025-01-25T17:50:53-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.7007415023,
+    "lng": -83.7889487378,
+    "_year": 2025,
+    "_month": 1
+  },
+  {
+    "id": 261070234,
+    "time_observed_at": "2025-02-08T20:18:59-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.6019575272,
+    "lng": -83.7691135581,
+    "_year": 2025,
+    "_month": 2
+  },
+  {
+    "id": 325595134,
+    "time_observed_at": "2025-05-06T09:58:44-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.6085746752,
+    "lng": -83.8223898411,
+    "_year": 2025,
+    "_month": 5
+  },
+  {
+    "id": 296632572,
+    "time_observed_at": "2025-07-09T08:34:20-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5544536448,
+    "lng": -83.7548524886,
+    "_year": 2025,
+    "_month": 7
+  },
+  {
+    "id": 297185252,
+    "time_observed_at": "2025-07-09T08:32:44-06:00",
+    "quality_grade": "needs_id",
+    "elevation": null,
+    "lat": 9.5545111111,
+    "lng": -83.7548388889,
+    "_year": 2025,
+    "_month": 7
+  },
+  {
+    "id": 302961723,
+    "time_observed_at": "2025-07-25T13:11:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.575005,
+    "lng": -83.7548333333,
+    "_year": 2025,
+    "_month": 7
+  },
+  {
+    "id": 302961724,
+    "time_observed_at": "2025-07-25T13:10:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5749516667,
+    "lng": -83.7548616667,
+    "_year": 2025,
+    "_month": 7
+  },
+  {
+    "id": 309682241,
+    "time_observed_at": "2025-07-09T08:33:15-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5544613997,
+    "lng": -83.7548747,
+    "_year": 2025,
+    "_month": 7
+  },
+  {
+    "id": 308004210,
+    "time_observed_at": "2025-08-10T08:36:41-06:00",
+    "quality_grade": "needs_id",
+    "elevation": null,
+    "lat": 9.5545389461,
+    "lng": -83.7548290193,
+    "_year": 2025,
+    "_month": 8
+  },
+  {
+    "id": 311440670,
+    "time_observed_at": "2025-08-25T17:55:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5632427135,
+    "lng": -83.7548559224,
+    "_year": 2025,
+    "_month": 8
+  },
+  {
+    "id": 311440671,
+    "time_observed_at": "2025-08-25T17:33:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5632427135,
+    "lng": -83.7548559224,
+    "_year": 2025,
+    "_month": 8
+  },
+  {
+    "id": 313915947,
+    "time_observed_at": "2025-09-14T12:45:23-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5746966667,
+    "lng": -83.7550366667,
+    "_year": 2025,
+    "_month": 9
+  },
+  {
+    "id": 322028175,
+    "time_observed_at": "2025-10-15T19:22:16-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.63182,
+    "lng": -83.8553616667,
+    "_year": 2025,
+    "_month": 10
+  },
+  {
+    "id": 327216482,
+    "time_observed_at": "2025-10-26T11:55:20-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5861283333,
+    "lng": -83.7630533333,
+    "_year": 2025,
+    "_month": 10
+  },
+  {
+    "id": 325804713,
+    "time_observed_at": "2025-11-09T04:25:45-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5681716667,
+    "lng": -83.75457,
+    "_year": 2025,
+    "_month": 11
+  },
+  {
+    "id": 328113358,
+    "time_observed_at": "2025-11-24T10:45:00-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5657829933,
+    "lng": -83.7543438817,
+    "_year": 2025,
+    "_month": 11
+  },
+  {
+    "id": 331714690,
+    "time_observed_at": "2025-11-23T20:47:50-06:00",
+    "quality_grade": "research",
+    "elevation": null,
+    "lat": 9.5893430704,
+    "lng": -83.7727341056,
+    "_year": 2025,
+    "_month": 11
+  }
+]

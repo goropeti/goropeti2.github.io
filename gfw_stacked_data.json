@@ -1,0 +1,4804 @@
+{
+  "Global": [
+    {
+      "year": 2001,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 65433.985228059755
+    },
+    {
+      "year": 2001,
+      "driver": "Logging",
+      "tc_loss_ha": 4136736.357268613
+    },
+    {
+      "year": 2001,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 165567.16621813507
+    },
+    {
+      "year": 2001,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 5268796.41879878
+    },
+    {
+      "year": 2001,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 159983.47580052327
+    },
+    {
+      "year": 2001,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 895690.9425952923
+    },
+    {
+      "year": 2001,
+      "driver": "Wildfire",
+      "tc_loss_ha": 2525364.7665826264
+    },
+    {
+      "year": 2002,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 79316.37386734187
+    },
+    {
+      "year": 2002,
+      "driver": "Logging",
+      "tc_loss_ha": 4210966.092436512
+    },
+    {
+      "year": 2002,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 192485.34046114463
+    },
+    {
+      "year": 2002,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 6108257.81114353
+    },
+    {
+      "year": 2002,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 158132.30674900947
+    },
+    {
+      "year": 2002,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 996920.5479107269
+    },
+    {
+      "year": 2002,
+      "driver": "Wildfire",
+      "tc_loss_ha": 4592959.058131501
+    },
+    {
+      "year": 2003,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 61562.62707298035
+    },
+    {
+      "year": 2003,
+      "driver": "Logging",
+      "tc_loss_ha": 3454552.1006214838
+    },
+    {
+      "year": 2003,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 125485.47587172246
+    },
+    {
+      "year": 2003,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 5409643.852699569
+    },
+    {
+      "year": 2003,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 137820.33817804448
+    },
+    {
+      "year": 2003,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 658685.6358161521
+    },
+    {
+      "year": 2003,
+      "driver": "Wildfire",
+      "tc_loss_ha": 4550024.101822738
+    },
+    {
+      "year": 2004,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 104562.26881081043
+    },
+    {
+      "year": 2004,
+      "driver": "Logging",
+      "tc_loss_ha": 5568425.425676021
+    },
+    {
+      "year": 2004,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 250966.53523802984
+    },
+    {
+      "year": 2004,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 7155862.553495671
+    },
+    {
+      "year": 2004,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 222399.19336559228
+    },
+    {
+      "year": 2004,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 860567.384839322
+    },
+    {
+      "year": 2004,
+      "driver": "Wildfire",
+      "tc_loss_ha": 5618169.9862047285
+    },
+    {
+      "year": 2005,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 113776.84320163458
+    },
+    {
+      "year": 2005,
+      "driver": "Logging",
+      "tc_loss_ha": 5523094.6582152005
+    },
+    {
+      "year": 2005,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 231634.55858764914
+    },
+    {
+      "year": 2005,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 7072472.282025699
+    },
+    {
+      "year": 2005,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 227535.06515881393
+    },
+    {
+      "year": 2005,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 915725.1335558341
+    },
+    {
+      "year": 2005,
+      "driver": "Wildfire",
+      "tc_loss_ha": 3899384.786009416
+    },
+    {
+      "year": 2006,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 126750.67112334509
+    },
+    {
+      "year": 2006,
+      "driver": "Logging",
+      "tc_loss_ha": 5412869.108438518
+    },
+    {
+      "year": 2006,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 210533.4887067386
+    },
+    {
+      "year": 2006,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 6431011.922024512
+    },
+    {
+      "year": 2006,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 237254.5217090345
+    },
+    {
+      "year": 2006,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 959669.1912971472
+    },
+    {
+      "year": 2006,
+      "driver": "Wildfire",
+      "tc_loss_ha": 4162296.598954831
+    },
+    {
+      "year": 2007,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 161018.16947529608
+    },
+    {
+      "year": 2007,
+      "driver": "Logging",
+      "tc_loss_ha": 5706726.5975285135
+    },
+    {
+      "year": 2007,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 281704.24136519595
+    },
+    {
+      "year": 2007,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 6848623.519386644
+    },
+    {
+      "year": 2007,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 239806.4387556336
+    },
+    {
+      "year": 2007,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 1066988.6393993334
+    },
+    {
+      "year": 2007,
+      "driver": "Wildfire",
+      "tc_loss_ha": 3969673.942514193
+    },
+    {
+      "year": 2008,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 159977.4317751783
+    },
+    {
+      "year": 2008,
+      "driver": "Logging",
+      "tc_loss_ha": 5647493.851747502
+    },
+    {
+      "year": 2008,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 249061.7897962735
+    },
+    {
+      "year": 2008,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 6966486.934040295
+    },
+    {
+      "year": 2008,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 219614.3528472447
+    },
+    {
+      "year": 2008,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 961791.4291190784
+    },
+    {
+      "year": 2008,
+      "driver": "Wildfire",
+      "tc_loss_ha": 4288091.178954151
+    },
+    {
+      "year": 2009,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 180208.77621368915
+    },
+    {
+      "year": 2009,
+      "driver": "Logging",
+      "tc_loss_ha": 4906801.580899591
+    },
+    {
+      "year": 2009,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 235313.38395892238
+    },
+    {
+      "year": 2009,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 7180667.204220872
+    },
+    {
+      "year": 2009,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 192888.8071838621
+    },
+    {
+      "year": 2009,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 1309855.6200386381
+    },
+    {
+      "year": 2009,
+      "driver": "Wildfire",
+      "tc_loss_ha": 2858587.8802734576
+    },
+    {
+      "year": 2010,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 173022.00819660164
+    },
+    {
+      "year": 2010,
+      "driver": "Logging",
+      "tc_loss_ha": 5453591.029964791
+    },
+    {
+      "year": 2010,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 285889.10215893923
+    },
+    {
+      "year": 2010,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 7360346.418776586
+    },
+    {
+      "year": 2010,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 195910.30227858387
+    },
+    {
+      "year": 2010,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 1354430.0292023383
+    },
+    {
+      "year": 2010,
+      "driver": "Wildfire",
+      "tc_loss_ha": 3599439.285223585
+    },
+    {
+      "year": 2011,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 206731.3834938152
+    },
+    {
+      "year": 2011,
+      "driver": "Logging",
+      "tc_loss_ha": 5041108.706726002
+    },
+    {
+      "year": 2011,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 258013.78442229272
+    },
+    {
+      "year": 2011,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 6609281.608576376
+    },
+    {
+      "year": 2011,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 172707.73526962023
+    },
+    {
+      "year": 2011,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 953184.7150194731
+    },
+    {
+      "year": 2011,
+      "driver": "Wildfire",
+      "tc_loss_ha": 4218628.718169438
+    },
+    {
+      "year": 2012,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 271202.98813873064
+    },
+    {
+      "year": 2012,
+      "driver": "Logging",
+      "tc_loss_ha": 5889760.407619828
+    },
+    {
+      "year": 2012,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 343242.9868263868
+    },
+    {
+      "year": 2012,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 8395037.198317751
+    },
+    {
+      "year": 2012,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 196865.96299115435
+    },
+    {
+      "year": 2012,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 1291158.7830963961
+    },
+    {
+      "year": 2012,
+      "driver": "Wildfire",
+      "tc_loss_ha": 6927539.9853802435
+    },
+    {
+      "year": 2013,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 156299.21968317445
+    },
+    {
+      "year": 2013,
+      "driver": "Logging",
+      "tc_loss_ha": 4726703.172839567
+    },
+    {
+      "year": 2013,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 186124.75591851346
+    },
+    {
+      "year": 2013,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 5812459.840732801
+    },
+    {
+      "year": 2013,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 134510.49753717572
+    },
+    {
+      "year": 2013,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 2339308.3186360337
+    },
+    {
+      "year": 2013,
+      "driver": "Wildfire",
+      "tc_loss_ha": 7148201.094347695
+    },
+    {
+      "year": 2014,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 261180.35262108367
+    },
+    {
+      "year": 2014,
+      "driver": "Logging",
+      "tc_loss_ha": 5527687.297605122
+    },
+    {
+      "year": 2014,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 261210.5361644511
+    },
+    {
+      "year": 2014,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 7885460.664186364
+    },
+    {
+      "year": 2014,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 182027.6090131192
+    },
+    {
+      "year": 2014,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 3040010.9234891576
+    },
+    {
+      "year": 2014,
+      "driver": "Wildfire",
+      "tc_loss_ha": 6444236.8267145
+    },
+    {
+      "year": 2015,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 196091.7975989073
+    },
+    {
+      "year": 2015,
+      "driver": "Logging",
+      "tc_loss_ha": 5086169.532058777
+    },
+    {
+      "year": 2015,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 189669.36718024313
+    },
+    {
+      "year": 2015,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 6042886.102568273
+    },
+    {
+      "year": 2015,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 143097.8976749273
+    },
+    {
+      "year": 2015,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 2634940.0534137865
+    },
+    {
+      "year": 2015,
+      "driver": "Wildfire",
+      "tc_loss_ha": 5270016.25072931
+    },
+    {
+      "year": 2016,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 282711.58433470543
+    },
+    {
+      "year": 2016,
+      "driver": "Logging",
+      "tc_loss_ha": 6742925.035661857
+    },
+    {
+      "year": 2016,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 453955.83342810965
+    },
+    {
+      "year": 2016,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 9194915.100461414
+    },
+    {
+      "year": 2016,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 224391.300142925
+    },
+    {
+      "year": 2016,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 3637011.903856141
+    },
+    {
+      "year": 2016,
+      "driver": "Wildfire",
+      "tc_loss_ha": 9059042.213514097
+    },
+    {
+      "year": 2017,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 291258.85766309546
+    },
+    {
+      "year": 2017,
+      "driver": "Logging",
+      "tc_loss_ha": 6968556.046336605
+    },
+    {
+      "year": 2017,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 932376.4552633769
+    },
+    {
+      "year": 2017,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 9242363.188302627
+    },
+    {
+      "year": 2017,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 252621.8433754209
+    },
+    {
+      "year": 2017,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 3884065.9814471444
+    },
+    {
+      "year": 2017,
+      "driver": "Wildfire",
+      "tc_loss_ha": 7642519.820817357
+    },
+    {
+      "year": 2018,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 252046.02989999132
+    },
+    {
+      "year": 2018,
+      "driver": "Logging",
+      "tc_loss_ha": 6419270.423782113
+    },
+    {
+      "year": 2018,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 888507.0624767469
+    },
+    {
+      "year": 2018,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 7374828.344028918
+    },
+    {
+      "year": 2018,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 193835.229071423
+    },
+    {
+      "year": 2018,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 3219223.3927039932
+    },
+    {
+      "year": 2018,
+      "driver": "Wildfire",
+      "tc_loss_ha": 6349407.238643916
+    },
+    {
+      "year": 2019,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 236476.9184105444
+    },
+    {
+      "year": 2019,
+      "driver": "Logging",
+      "tc_loss_ha": 6213615.09500372
+    },
+    {
+      "year": 2019,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 266512.6609273493
+    },
+    {
+      "year": 2019,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 6851695.5067836745
+    },
+    {
+      "year": 2019,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 176994.80225068878
+    },
+    {
+      "year": 2019,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 2974126.7889530114
+    },
+    {
+      "year": 2019,
+      "driver": "Wildfire",
+      "tc_loss_ha": 7404449.641269218
+    },
+    {
+      "year": 2020,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 229412.66028394678
+    },
+    {
+      "year": 2020,
+      "driver": "Logging",
+      "tc_loss_ha": 5888170.4615336135
+    },
+    {
+      "year": 2020,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 322279.4030101923
+    },
+    {
+      "year": 2020,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 6902536.770098977
+    },
+    {
+      "year": 2020,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 171098.47825418226
+    },
+    {
+      "year": 2020,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 3123354.587552404
+    },
+    {
+      "year": 2020,
+      "driver": "Wildfire",
+      "tc_loss_ha": 9106294.325036332
+    },
+    {
+      "year": 2021,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 225128.36548198963
+    },
+    {
+      "year": 2021,
+      "driver": "Logging",
+      "tc_loss_ha": 5900306.736887353
+    },
+    {
+      "year": 2021,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 211847.21227264803
+    },
+    {
+      "year": 2021,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 6674686.605068752
+    },
+    {
+      "year": 2021,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 165454.52472795066
+    },
+    {
+      "year": 2021,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 2785309.869108368
+    },
+    {
+      "year": 2021,
+      "driver": "Wildfire",
+      "tc_loss_ha": 9255838.586365014
+    },
+    {
+      "year": 2022,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 248539.25914320388
+    },
+    {
+      "year": 2022,
+      "driver": "Logging",
+      "tc_loss_ha": 5747656.549741533
+    },
+    {
+      "year": 2022,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 180643.13122238673
+    },
+    {
+      "year": 2022,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 6978014.393290842
+    },
+    {
+      "year": 2022,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 166695.7553852695
+    },
+    {
+      "year": 2022,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 2718268.732877062
+    },
+    {
+      "year": 2022,
+      "driver": "Wildfire",
+      "tc_loss_ha": 6724901.651876748
+    },
+    {
+      "year": 2023,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 312453.93847131525
+    },
+    {
+      "year": 2023,
+      "driver": "Logging",
+      "tc_loss_ha": 5389113.425710808
+    },
+    {
+      "year": 2023,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 203644.01496992097
+    },
+    {
+      "year": 2023,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 7197149.500244541
+    },
+    {
+      "year": 2023,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 157646.50212702836
+    },
+    {
+      "year": 2023,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 3004376.220960239
+    },
+    {
+      "year": 2023,
+      "driver": "Wildfire",
+      "tc_loss_ha": 11953027.502392903
+    },
+    {
+      "year": 2024,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 254542.39869275363
+    },
+    {
+      "year": 2024,
+      "driver": "Logging",
+      "tc_loss_ha": 5252289.580710745
+    },
+    {
+      "year": 2024,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 298447.88249715406
+    },
+    {
+      "year": 2024,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 6749245.291946868
+    },
+    {
+      "year": 2024,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 157684.88130124222
+    },
+    {
+      "year": 2024,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 2956506.830347433
+    },
+    {
+      "year": 2024,
+      "driver": "Wildfire",
+      "tc_loss_ha": 13874632.009169964
+    }
+  ],
+  "Russia": [
+    {
+      "year": 2001,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 8679.0
+    },
+    {
+      "year": 2001,
+      "driver": "Logging",
+      "tc_loss_ha": 493213.0
+    },
+    {
+      "year": 2001,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 17353.0
+    },
+    {
+      "year": 2001,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 5618.0
+    },
+    {
+      "year": 2001,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 2884.0
+    },
+    {
+      "year": 2001,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 7.0
+    },
+    {
+      "year": 2001,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1275005.0
+    },
+    {
+      "year": 2002,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 9125.0
+    },
+    {
+      "year": 2002,
+      "driver": "Logging",
+      "tc_loss_ha": 534123.0
+    },
+    {
+      "year": 2002,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 12679.0
+    },
+    {
+      "year": 2002,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 3465.0
+    },
+    {
+      "year": 2002,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 2923.0
+    },
+    {
+      "year": 2002,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 4.0
+    },
+    {
+      "year": 2002,
+      "driver": "Wildfire",
+      "tc_loss_ha": 2118938.0
+    },
+    {
+      "year": 2003,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 7571.0
+    },
+    {
+      "year": 2003,
+      "driver": "Logging",
+      "tc_loss_ha": 436479.0
+    },
+    {
+      "year": 2003,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 7669.0
+    },
+    {
+      "year": 2003,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1244.0
+    },
+    {
+      "year": 2003,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 1989.0
+    },
+    {
+      "year": 2003,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 0.0
+    },
+    {
+      "year": 2003,
+      "driver": "Wildfire",
+      "tc_loss_ha": 2564308.0
+    },
+    {
+      "year": 2004,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 16579.0
+    },
+    {
+      "year": 2004,
+      "driver": "Logging",
+      "tc_loss_ha": 738276.0
+    },
+    {
+      "year": 2004,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 24901.0
+    },
+    {
+      "year": 2004,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2924.0
+    },
+    {
+      "year": 2004,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 3682.0
+    },
+    {
+      "year": 2004,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 2.0
+    },
+    {
+      "year": 2004,
+      "driver": "Wildfire",
+      "tc_loss_ha": 2709701.0
+    },
+    {
+      "year": 2005,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 18058.0
+    },
+    {
+      "year": 2005,
+      "driver": "Logging",
+      "tc_loss_ha": 711883.0
+    },
+    {
+      "year": 2005,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 16725.0
+    },
+    {
+      "year": 2005,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1867.0
+    },
+    {
+      "year": 2005,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 4002.0
+    },
+    {
+      "year": 2005,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 2.0
+    },
+    {
+      "year": 2005,
+      "driver": "Wildfire",
+      "tc_loss_ha": 818551.0
+    },
+    {
+      "year": 2006,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 23319.0
+    },
+    {
+      "year": 2006,
+      "driver": "Logging",
+      "tc_loss_ha": 676236.0
+    },
+    {
+      "year": 2006,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 20685.0
+    },
+    {
+      "year": 2006,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1972.0
+    },
+    {
+      "year": 2006,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 4437.0
+    },
+    {
+      "year": 2006,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 1.0
+    },
+    {
+      "year": 2006,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1486973.0
+    },
+    {
+      "year": 2007,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 30347.0
+    },
+    {
+      "year": 2007,
+      "driver": "Logging",
+      "tc_loss_ha": 780051.0
+    },
+    {
+      "year": 2007,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 17297.0
+    },
+    {
+      "year": 2007,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2046.0
+    },
+    {
+      "year": 2007,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5817.0
+    },
+    {
+      "year": 2007,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 1.0
+    },
+    {
+      "year": 2007,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1485783.0
+    },
+    {
+      "year": 2008,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 32380.0
+    },
+    {
+      "year": 2008,
+      "driver": "Logging",
+      "tc_loss_ha": 744952.0
+    },
+    {
+      "year": 2008,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 18333.0
+    },
+    {
+      "year": 2008,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1725.0
+    },
+    {
+      "year": 2008,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5604.0
+    },
+    {
+      "year": 2008,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 0.0
+    },
+    {
+      "year": 2008,
+      "driver": "Wildfire",
+      "tc_loss_ha": 2225516.0
+    },
+    {
+      "year": 2009,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 31123.0
+    },
+    {
+      "year": 2009,
+      "driver": "Logging",
+      "tc_loss_ha": 783301.0
+    },
+    {
+      "year": 2009,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 23533.0
+    },
+    {
+      "year": 2009,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2437.0
+    },
+    {
+      "year": 2009,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5191.0
+    },
+    {
+      "year": 2009,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 1.0
+    },
+    {
+      "year": 2009,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1245171.0
+    },
+    {
+      "year": 2010,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 35254.0
+    },
+    {
+      "year": 2010,
+      "driver": "Logging",
+      "tc_loss_ha": 835053.0
+    },
+    {
+      "year": 2010,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 24620.0
+    },
+    {
+      "year": 2010,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 3096.0
+    },
+    {
+      "year": 2010,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 6338.0
+    },
+    {
+      "year": 2010,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 3.0
+    },
+    {
+      "year": 2010,
+      "driver": "Wildfire",
+      "tc_loss_ha": 931467.0
+    },
+    {
+      "year": 2011,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 29860.0
+    },
+    {
+      "year": 2011,
+      "driver": "Logging",
+      "tc_loss_ha": 773255.0
+    },
+    {
+      "year": 2011,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 26519.0
+    },
+    {
+      "year": 2011,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2994.0
+    },
+    {
+      "year": 2011,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 6755.0
+    },
+    {
+      "year": 2011,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 3.0
+    },
+    {
+      "year": 2011,
+      "driver": "Wildfire",
+      "tc_loss_ha": 2160798.0
+    },
+    {
+      "year": 2012,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 42732.0
+    },
+    {
+      "year": 2012,
+      "driver": "Logging",
+      "tc_loss_ha": 945780.0
+    },
+    {
+      "year": 2012,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 46873.0
+    },
+    {
+      "year": 2012,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 3088.0
+    },
+    {
+      "year": 2012,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 7187.0
+    },
+    {
+      "year": 2012,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 0.0
+    },
+    {
+      "year": 2012,
+      "driver": "Wildfire",
+      "tc_loss_ha": 4308706.0
+    },
+    {
+      "year": 2013,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 22425.0
+    },
+    {
+      "year": 2013,
+      "driver": "Logging",
+      "tc_loss_ha": 739354.0
+    },
+    {
+      "year": 2013,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 35961.0
+    },
+    {
+      "year": 2013,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 703.0
+    },
+    {
+      "year": 2013,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 4078.0
+    },
+    {
+      "year": 2013,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 0.0
+    },
+    {
+      "year": 2013,
+      "driver": "Wildfire",
+      "tc_loss_ha": 4137215.0
+    },
+    {
+      "year": 2014,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 35143.0
+    },
+    {
+      "year": 2014,
+      "driver": "Logging",
+      "tc_loss_ha": 773744.0
+    },
+    {
+      "year": 2014,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 31802.0
+    },
+    {
+      "year": 2014,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 912.0
+    },
+    {
+      "year": 2014,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5512.0
+    },
+    {
+      "year": 2014,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 0.0
+    },
+    {
+      "year": 2014,
+      "driver": "Wildfire",
+      "tc_loss_ha": 3627336.0
+    },
+    {
+      "year": 2015,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 32614.0
+    },
+    {
+      "year": 2015,
+      "driver": "Logging",
+      "tc_loss_ha": 761441.0
+    },
+    {
+      "year": 2015,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 29028.0
+    },
+    {
+      "year": 2015,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 852.0
+    },
+    {
+      "year": 2015,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 3872.0
+    },
+    {
+      "year": 2015,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 0.0
+    },
+    {
+      "year": 2015,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1495586.0
+    },
+    {
+      "year": 2016,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 54055.0
+    },
+    {
+      "year": 2016,
+      "driver": "Logging",
+      "tc_loss_ha": 1002604.0
+    },
+    {
+      "year": 2016,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 108379.0
+    },
+    {
+      "year": 2016,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2562.0
+    },
+    {
+      "year": 2016,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 6143.0
+    },
+    {
+      "year": 2016,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 6.0
+    },
+    {
+      "year": 2016,
+      "driver": "Wildfire",
+      "tc_loss_ha": 3870042.0
+    },
+    {
+      "year": 2017,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 56218.0
+    },
+    {
+      "year": 2017,
+      "driver": "Logging",
+      "tc_loss_ha": 1119262.0
+    },
+    {
+      "year": 2017,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 545047.0
+    },
+    {
+      "year": 2017,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2862.0
+    },
+    {
+      "year": 2017,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 4828.0
+    },
+    {
+      "year": 2017,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 1.0
+    },
+    {
+      "year": 2017,
+      "driver": "Wildfire",
+      "tc_loss_ha": 3553218.0
+    },
+    {
+      "year": 2018,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 48521.0
+    },
+    {
+      "year": 2018,
+      "driver": "Logging",
+      "tc_loss_ha": 1106441.0
+    },
+    {
+      "year": 2018,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 694789.0
+    },
+    {
+      "year": 2018,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1816.0
+    },
+    {
+      "year": 2018,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 3436.0
+    },
+    {
+      "year": 2018,
+      "driver": "Wildfire",
+      "tc_loss_ha": 3700898.0
+    },
+    {
+      "year": 2019,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 43267.0
+    },
+    {
+      "year": 2019,
+      "driver": "Logging",
+      "tc_loss_ha": 1002451.0
+    },
+    {
+      "year": 2019,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 45659.0
+    },
+    {
+      "year": 2019,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1199.0
+    },
+    {
+      "year": 2019,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 3470.0
+    },
+    {
+      "year": 2019,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 0.0
+    },
+    {
+      "year": 2019,
+      "driver": "Wildfire",
+      "tc_loss_ha": 2586253.0
+    },
+    {
+      "year": 2020,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 46684.0
+    },
+    {
+      "year": 2020,
+      "driver": "Logging",
+      "tc_loss_ha": 1009268.0
+    },
+    {
+      "year": 2020,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 106698.0
+    },
+    {
+      "year": 2020,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1342.0
+    },
+    {
+      "year": 2020,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 3521.0
+    },
+    {
+      "year": 2020,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 2.0
+    },
+    {
+      "year": 2020,
+      "driver": "Wildfire",
+      "tc_loss_ha": 4267667.0
+    },
+    {
+      "year": 2021,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 43635.0
+    },
+    {
+      "year": 2021,
+      "driver": "Logging",
+      "tc_loss_ha": 1027565.0
+    },
+    {
+      "year": 2021,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 29801.0
+    },
+    {
+      "year": 2021,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1100.0
+    },
+    {
+      "year": 2021,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 3577.0
+    },
+    {
+      "year": 2021,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 0.0
+    },
+    {
+      "year": 2021,
+      "driver": "Wildfire",
+      "tc_loss_ha": 5408222.0
+    },
+    {
+      "year": 2022,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 47268.0
+    },
+    {
+      "year": 2022,
+      "driver": "Logging",
+      "tc_loss_ha": 1025688.0
+    },
+    {
+      "year": 2022,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 31043.0
+    },
+    {
+      "year": 2022,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1277.0
+    },
+    {
+      "year": 2022,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 3803.0
+    },
+    {
+      "year": 2022,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 0.0
+    },
+    {
+      "year": 2022,
+      "driver": "Wildfire",
+      "tc_loss_ha": 3174097.0
+    },
+    {
+      "year": 2023,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 51995.0
+    },
+    {
+      "year": 2023,
+      "driver": "Logging",
+      "tc_loss_ha": 897071.0
+    },
+    {
+      "year": 2023,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 35052.0
+    },
+    {
+      "year": 2023,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1785.0
+    },
+    {
+      "year": 2023,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 3830.0
+    },
+    {
+      "year": 2023,
+      "driver": "Wildfire",
+      "tc_loss_ha": 2363272.0
+    },
+    {
+      "year": 2024,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 42078.0
+    },
+    {
+      "year": 2024,
+      "driver": "Logging",
+      "tc_loss_ha": 881561.0
+    },
+    {
+      "year": 2024,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 46454.0
+    },
+    {
+      "year": 2024,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2050.0
+    },
+    {
+      "year": 2024,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 4217.0
+    },
+    {
+      "year": 2024,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 0.0
+    },
+    {
+      "year": 2024,
+      "driver": "Wildfire",
+      "tc_loss_ha": 4201268.0
+    }
+  ],
+  "Brazil": [
+    {
+      "year": 2001,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 6873.0
+    },
+    {
+      "year": 2001,
+      "driver": "Logging",
+      "tc_loss_ha": 231318.0
+    },
+    {
+      "year": 2001,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 18891.0
+    },
+    {
+      "year": 2001,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2380528.0
+    },
+    {
+      "year": 2001,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 7701.0
+    },
+    {
+      "year": 2001,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 49205.0
+    },
+    {
+      "year": 2001,
+      "driver": "Wildfire",
+      "tc_loss_ha": 41269.0
+    },
+    {
+      "year": 2002,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 7432.0
+    },
+    {
+      "year": 2002,
+      "driver": "Logging",
+      "tc_loss_ha": 272996.0
+    },
+    {
+      "year": 2002,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 16513.0
+    },
+    {
+      "year": 2002,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 3085216.0
+    },
+    {
+      "year": 2002,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 8955.0
+    },
+    {
+      "year": 2002,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 57218.0
+    },
+    {
+      "year": 2002,
+      "driver": "Wildfire",
+      "tc_loss_ha": 51532.0
+    },
+    {
+      "year": 2003,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 5906.0
+    },
+    {
+      "year": 2003,
+      "driver": "Logging",
+      "tc_loss_ha": 240533.0
+    },
+    {
+      "year": 2003,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 16833.0
+    },
+    {
+      "year": 2003,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2871820.0
+    },
+    {
+      "year": 2003,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 6709.0
+    },
+    {
+      "year": 2003,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 38049.0
+    },
+    {
+      "year": 2003,
+      "driver": "Wildfire",
+      "tc_loss_ha": 62111.0
+    },
+    {
+      "year": 2004,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 7849.0
+    },
+    {
+      "year": 2004,
+      "driver": "Logging",
+      "tc_loss_ha": 291476.0
+    },
+    {
+      "year": 2004,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 14754.0
+    },
+    {
+      "year": 2004,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 3400468.0
+    },
+    {
+      "year": 2004,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 7872.0
+    },
+    {
+      "year": 2004,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 53807.0
+    },
+    {
+      "year": 2004,
+      "driver": "Wildfire",
+      "tc_loss_ha": 64941.0
+    },
+    {
+      "year": 2005,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 9011.0
+    },
+    {
+      "year": 2005,
+      "driver": "Logging",
+      "tc_loss_ha": 297878.0
+    },
+    {
+      "year": 2005,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 21677.0
+    },
+    {
+      "year": 2005,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 3032134.0
+    },
+    {
+      "year": 2005,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 8004.0
+    },
+    {
+      "year": 2005,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 43658.0
+    },
+    {
+      "year": 2005,
+      "driver": "Wildfire",
+      "tc_loss_ha": 67188.0
+    },
+    {
+      "year": 2006,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 6868.0
+    },
+    {
+      "year": 2006,
+      "driver": "Logging",
+      "tc_loss_ha": 288097.0
+    },
+    {
+      "year": 2006,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 19470.0
+    },
+    {
+      "year": 2006,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2427099.0
+    },
+    {
+      "year": 2006,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 7766.0
+    },
+    {
+      "year": 2006,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 49553.0
+    },
+    {
+      "year": 2006,
+      "driver": "Wildfire",
+      "tc_loss_ha": 71245.0
+    },
+    {
+      "year": 2007,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 10840.0
+    },
+    {
+      "year": 2007,
+      "driver": "Logging",
+      "tc_loss_ha": 272701.0
+    },
+    {
+      "year": 2007,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 23175.0
+    },
+    {
+      "year": 2007,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2138195.0
+    },
+    {
+      "year": 2007,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 9585.0
+    },
+    {
+      "year": 2007,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 44495.0
+    },
+    {
+      "year": 2007,
+      "driver": "Wildfire",
+      "tc_loss_ha": 114979.0
+    },
+    {
+      "year": 2008,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 11379.0
+    },
+    {
+      "year": 2008,
+      "driver": "Logging",
+      "tc_loss_ha": 265693.0
+    },
+    {
+      "year": 2008,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 18416.0
+    },
+    {
+      "year": 2008,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2007460.0
+    },
+    {
+      "year": 2008,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 9753.0
+    },
+    {
+      "year": 2008,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 49916.0
+    },
+    {
+      "year": 2008,
+      "driver": "Wildfire",
+      "tc_loss_ha": 74023.0
+    },
+    {
+      "year": 2009,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 11408.0
+    },
+    {
+      "year": 2009,
+      "driver": "Logging",
+      "tc_loss_ha": 223292.0
+    },
+    {
+      "year": 2009,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 24383.0
+    },
+    {
+      "year": 2009,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1405454.0
+    },
+    {
+      "year": 2009,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 8596.0
+    },
+    {
+      "year": 2009,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 59749.0
+    },
+    {
+      "year": 2009,
+      "driver": "Wildfire",
+      "tc_loss_ha": 78119.0
+    },
+    {
+      "year": 2010,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 12803.0
+    },
+    {
+      "year": 2010,
+      "driver": "Logging",
+      "tc_loss_ha": 286848.0
+    },
+    {
+      "year": 2010,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 34753.0
+    },
+    {
+      "year": 2010,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2083885.0
+    },
+    {
+      "year": 2010,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 9942.0
+    },
+    {
+      "year": 2010,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 52330.0
+    },
+    {
+      "year": 2010,
+      "driver": "Wildfire",
+      "tc_loss_ha": 199079.0
+    },
+    {
+      "year": 2011,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 12594.0
+    },
+    {
+      "year": 2011,
+      "driver": "Logging",
+      "tc_loss_ha": 255572.0
+    },
+    {
+      "year": 2011,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 35256.0
+    },
+    {
+      "year": 2011,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1448066.0
+    },
+    {
+      "year": 2011,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 8441.0
+    },
+    {
+      "year": 2011,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 31385.0
+    },
+    {
+      "year": 2011,
+      "driver": "Wildfire",
+      "tc_loss_ha": 123215.0
+    },
+    {
+      "year": 2012,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 18872.0
+    },
+    {
+      "year": 2012,
+      "driver": "Logging",
+      "tc_loss_ha": 357053.0
+    },
+    {
+      "year": 2012,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 50189.0
+    },
+    {
+      "year": 2012,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2196285.0
+    },
+    {
+      "year": 2012,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 13346.0
+    },
+    {
+      "year": 2012,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 44919.0
+    },
+    {
+      "year": 2012,
+      "driver": "Wildfire",
+      "tc_loss_ha": 209075.0
+    },
+    {
+      "year": 2013,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 13568.0
+    },
+    {
+      "year": 2013,
+      "driver": "Logging",
+      "tc_loss_ha": 229603.0
+    },
+    {
+      "year": 2013,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 19157.0
+    },
+    {
+      "year": 2013,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1445133.0
+    },
+    {
+      "year": 2013,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 9789.0
+    },
+    {
+      "year": 2013,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 92996.0
+    },
+    {
+      "year": 2013,
+      "driver": "Wildfire",
+      "tc_loss_ha": 126586.0
+    },
+    {
+      "year": 2014,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 25775.0
+    },
+    {
+      "year": 2014,
+      "driver": "Logging",
+      "tc_loss_ha": 288848.0
+    },
+    {
+      "year": 2014,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 44593.0
+    },
+    {
+      "year": 2014,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2054881.0
+    },
+    {
+      "year": 2014,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 11884.0
+    },
+    {
+      "year": 2014,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 77958.0
+    },
+    {
+      "year": 2014,
+      "driver": "Wildfire",
+      "tc_loss_ha": 178819.0
+    },
+    {
+      "year": 2015,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 25627.0
+    },
+    {
+      "year": 2015,
+      "driver": "Logging",
+      "tc_loss_ha": 196001.0
+    },
+    {
+      "year": 2015,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 27391.0
+    },
+    {
+      "year": 2015,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1699627.0
+    },
+    {
+      "year": 2015,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 7013.0
+    },
+    {
+      "year": 2015,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 51641.0
+    },
+    {
+      "year": 2015,
+      "driver": "Wildfire",
+      "tc_loss_ha": 211138.0
+    },
+    {
+      "year": 2016,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 30220.0
+    },
+    {
+      "year": 2016,
+      "driver": "Logging",
+      "tc_loss_ha": 321336.0
+    },
+    {
+      "year": 2016,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 98113.0
+    },
+    {
+      "year": 2016,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2980399.0
+    },
+    {
+      "year": 2016,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 10598.0
+    },
+    {
+      "year": 2016,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 154456.0
+    },
+    {
+      "year": 2016,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1776195.0
+    },
+    {
+      "year": 2017,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 39361.0
+    },
+    {
+      "year": 2017,
+      "driver": "Logging",
+      "tc_loss_ha": 357637.0
+    },
+    {
+      "year": 2017,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 60885.0
+    },
+    {
+      "year": 2017,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2756616.0
+    },
+    {
+      "year": 2017,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 12593.0
+    },
+    {
+      "year": 2017,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 137623.0
+    },
+    {
+      "year": 2017,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1144367.0
+    },
+    {
+      "year": 2018,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 25760.0
+    },
+    {
+      "year": 2018,
+      "driver": "Logging",
+      "tc_loss_ha": 271221.0
+    },
+    {
+      "year": 2018,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 29017.0
+    },
+    {
+      "year": 2018,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2121334.0
+    },
+    {
+      "year": 2018,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 6603.0
+    },
+    {
+      "year": 2018,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 105576.0
+    },
+    {
+      "year": 2018,
+      "driver": "Wildfire",
+      "tc_loss_ha": 385744.0
+    },
+    {
+      "year": 2019,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 25818.0
+    },
+    {
+      "year": 2019,
+      "driver": "Logging",
+      "tc_loss_ha": 238980.0
+    },
+    {
+      "year": 2019,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 33063.0
+    },
+    {
+      "year": 2019,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1998742.0
+    },
+    {
+      "year": 2019,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5562.0
+    },
+    {
+      "year": 2019,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 64975.0
+    },
+    {
+      "year": 2019,
+      "driver": "Wildfire",
+      "tc_loss_ha": 325869.0
+    },
+    {
+      "year": 2020,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 25624.0
+    },
+    {
+      "year": 2020,
+      "driver": "Logging",
+      "tc_loss_ha": 228227.0
+    },
+    {
+      "year": 2020,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 42896.0
+    },
+    {
+      "year": 2020,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2049395.0
+    },
+    {
+      "year": 2020,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5809.0
+    },
+    {
+      "year": 2020,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 78676.0
+    },
+    {
+      "year": 2020,
+      "driver": "Wildfire",
+      "tc_loss_ha": 855987.0
+    },
+    {
+      "year": 2021,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 26156.0
+    },
+    {
+      "year": 2021,
+      "driver": "Logging",
+      "tc_loss_ha": 233312.0
+    },
+    {
+      "year": 2021,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 34746.0
+    },
+    {
+      "year": 2021,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2138359.0
+    },
+    {
+      "year": 2021,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5440.0
+    },
+    {
+      "year": 2021,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 59394.0
+    },
+    {
+      "year": 2021,
+      "driver": "Wildfire",
+      "tc_loss_ha": 488422.0
+    },
+    {
+      "year": 2022,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 28026.0
+    },
+    {
+      "year": 2022,
+      "driver": "Logging",
+      "tc_loss_ha": 228009.0
+    },
+    {
+      "year": 2022,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 25740.0
+    },
+    {
+      "year": 2022,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 2479101.0
+    },
+    {
+      "year": 2022,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5629.0
+    },
+    {
+      "year": 2022,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 57115.0
+    },
+    {
+      "year": 2022,
+      "driver": "Wildfire",
+      "tc_loss_ha": 480311.0
+    },
+    {
+      "year": 2023,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 29197.0
+    },
+    {
+      "year": 2023,
+      "driver": "Logging",
+      "tc_loss_ha": 196026.0
+    },
+    {
+      "year": 2023,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 37524.0
+    },
+    {
+      "year": 2023,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1953454.0
+    },
+    {
+      "year": 2023,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 6121.0
+    },
+    {
+      "year": 2023,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 81310.0
+    },
+    {
+      "year": 2023,
+      "driver": "Wildfire",
+      "tc_loss_ha": 499881.0
+    },
+    {
+      "year": 2024,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 25966.0
+    },
+    {
+      "year": 2024,
+      "driver": "Logging",
+      "tc_loss_ha": 217132.0
+    },
+    {
+      "year": 2024,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 53478.0
+    },
+    {
+      "year": 2024,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1820189.0
+    },
+    {
+      "year": 2024,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5799.0
+    },
+    {
+      "year": 2024,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 81114.0
+    },
+    {
+      "year": 2024,
+      "driver": "Wildfire",
+      "tc_loss_ha": 2184201.0
+    }
+  ],
+  "Canada": [
+    {
+      "year": 2001,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 5714.0
+    },
+    {
+      "year": 2001,
+      "driver": "Logging",
+      "tc_loss_ha": 736627.0
+    },
+    {
+      "year": 2001,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 24557.0
+    },
+    {
+      "year": 2001,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 13764.0
+    },
+    {
+      "year": 2001,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5101.0
+    },
+    {
+      "year": 2001,
+      "driver": "Wildfire",
+      "tc_loss_ha": 562661.0
+    },
+    {
+      "year": 2002,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 7746.0
+    },
+    {
+      "year": 2002,
+      "driver": "Logging",
+      "tc_loss_ha": 794614.0
+    },
+    {
+      "year": 2002,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 71805.0
+    },
+    {
+      "year": 2002,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 13312.0
+    },
+    {
+      "year": 2002,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5771.0
+    },
+    {
+      "year": 2002,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1412630.0
+    },
+    {
+      "year": 2003,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 4134.0
+    },
+    {
+      "year": 2003,
+      "driver": "Logging",
+      "tc_loss_ha": 605186.0
+    },
+    {
+      "year": 2003,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 18742.0
+    },
+    {
+      "year": 2003,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 10057.0
+    },
+    {
+      "year": 2003,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 4824.0
+    },
+    {
+      "year": 2003,
+      "driver": "Wildfire",
+      "tc_loss_ha": 960025.0
+    },
+    {
+      "year": 2004,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 9748.0
+    },
+    {
+      "year": 2004,
+      "driver": "Logging",
+      "tc_loss_ha": 1047064.0
+    },
+    {
+      "year": 2004,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 41280.0
+    },
+    {
+      "year": 2004,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 18115.0
+    },
+    {
+      "year": 2004,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 9535.0
+    },
+    {
+      "year": 2004,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1571287.0
+    },
+    {
+      "year": 2005,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 10272.0
+    },
+    {
+      "year": 2005,
+      "driver": "Logging",
+      "tc_loss_ha": 1026316.0
+    },
+    {
+      "year": 2005,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 49212.0
+    },
+    {
+      "year": 2005,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 16571.0
+    },
+    {
+      "year": 2005,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 8876.0
+    },
+    {
+      "year": 2005,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1802264.0
+    },
+    {
+      "year": 2006,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 14051.0
+    },
+    {
+      "year": 2006,
+      "driver": "Logging",
+      "tc_loss_ha": 945957.0
+    },
+    {
+      "year": 2006,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 62981.0
+    },
+    {
+      "year": 2006,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 18994.0
+    },
+    {
+      "year": 2006,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 9594.0
+    },
+    {
+      "year": 2006,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1346099.0
+    },
+    {
+      "year": 2007,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 14669.0
+    },
+    {
+      "year": 2007,
+      "driver": "Logging",
+      "tc_loss_ha": 903862.0
+    },
+    {
+      "year": 2007,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 67154.0
+    },
+    {
+      "year": 2007,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 11554.0
+    },
+    {
+      "year": 2007,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 8799.0
+    },
+    {
+      "year": 2007,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1104224.0
+    },
+    {
+      "year": 2008,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 14922.0
+    },
+    {
+      "year": 2008,
+      "driver": "Logging",
+      "tc_loss_ha": 743120.0
+    },
+    {
+      "year": 2008,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 50857.0
+    },
+    {
+      "year": 2008,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 12930.0
+    },
+    {
+      "year": 2008,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 7898.0
+    },
+    {
+      "year": 2008,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1110830.0
+    },
+    {
+      "year": 2009,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 13672.0
+    },
+    {
+      "year": 2009,
+      "driver": "Logging",
+      "tc_loss_ha": 653952.0
+    },
+    {
+      "year": 2009,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 43634.0
+    },
+    {
+      "year": 2009,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 13977.0
+    },
+    {
+      "year": 2009,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 7071.0
+    },
+    {
+      "year": 2009,
+      "driver": "Wildfire",
+      "tc_loss_ha": 810645.0
+    },
+    {
+      "year": 2010,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 15882.0
+    },
+    {
+      "year": 2010,
+      "driver": "Logging",
+      "tc_loss_ha": 664122.0
+    },
+    {
+      "year": 2010,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 48183.0
+    },
+    {
+      "year": 2010,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 13084.0
+    },
+    {
+      "year": 2010,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 7393.0
+    },
+    {
+      "year": 2010,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1346574.0
+    },
+    {
+      "year": 2011,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 15649.0
+    },
+    {
+      "year": 2011,
+      "driver": "Logging",
+      "tc_loss_ha": 674815.0
+    },
+    {
+      "year": 2011,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 41646.0
+    },
+    {
+      "year": 2011,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 12342.0
+    },
+    {
+      "year": 2011,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5111.0
+    },
+    {
+      "year": 2011,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1402294.0
+    },
+    {
+      "year": 2012,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 24855.0
+    },
+    {
+      "year": 2012,
+      "driver": "Logging",
+      "tc_loss_ha": 807181.0
+    },
+    {
+      "year": 2012,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 73037.0
+    },
+    {
+      "year": 2012,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 27374.0
+    },
+    {
+      "year": 2012,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 7728.0
+    },
+    {
+      "year": 2012,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1589862.0
+    },
+    {
+      "year": 2013,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 14513.0
+    },
+    {
+      "year": 2013,
+      "driver": "Logging",
+      "tc_loss_ha": 724148.0
+    },
+    {
+      "year": 2013,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 24804.0
+    },
+    {
+      "year": 2013,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 12332.0
+    },
+    {
+      "year": 2013,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 4304.0
+    },
+    {
+      "year": 2013,
+      "driver": "Wildfire",
+      "tc_loss_ha": 2014389.0
+    },
+    {
+      "year": 2014,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 15915.0
+    },
+    {
+      "year": 2014,
+      "driver": "Logging",
+      "tc_loss_ha": 764169.0
+    },
+    {
+      "year": 2014,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 37007.0
+    },
+    {
+      "year": 2014,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 18638.0
+    },
+    {
+      "year": 2014,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5951.0
+    },
+    {
+      "year": 2014,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1792949.0
+    },
+    {
+      "year": 2015,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 11318.0
+    },
+    {
+      "year": 2015,
+      "driver": "Logging",
+      "tc_loss_ha": 769598.0
+    },
+    {
+      "year": 2015,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 14883.0
+    },
+    {
+      "year": 2015,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 19895.0
+    },
+    {
+      "year": 2015,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 4466.0
+    },
+    {
+      "year": 2015,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1909631.0
+    },
+    {
+      "year": 2016,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 14540.0
+    },
+    {
+      "year": 2016,
+      "driver": "Logging",
+      "tc_loss_ha": 904391.0
+    },
+    {
+      "year": 2016,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 21151.0
+    },
+    {
+      "year": 2016,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 29657.0
+    },
+    {
+      "year": 2016,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 7254.0
+    },
+    {
+      "year": 2016,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1102924.0
+    },
+    {
+      "year": 2017,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 13053.0
+    },
+    {
+      "year": 2017,
+      "driver": "Logging",
+      "tc_loss_ha": 959095.0
+    },
+    {
+      "year": 2017,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 51389.0
+    },
+    {
+      "year": 2017,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 25082.0
+    },
+    {
+      "year": 2017,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 7314.0
+    },
+    {
+      "year": 2017,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1501145.0
+    },
+    {
+      "year": 2018,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 12293.0
+    },
+    {
+      "year": 2018,
+      "driver": "Logging",
+      "tc_loss_ha": 886704.0
+    },
+    {
+      "year": 2018,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 19195.0
+    },
+    {
+      "year": 2018,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 23398.0
+    },
+    {
+      "year": 2018,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 6454.0
+    },
+    {
+      "year": 2018,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1192115.0
+    },
+    {
+      "year": 2019,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 10551.0
+    },
+    {
+      "year": 2019,
+      "driver": "Logging",
+      "tc_loss_ha": 856748.0
+    },
+    {
+      "year": 2019,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 22962.0
+    },
+    {
+      "year": 2019,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 17769.0
+    },
+    {
+      "year": 2019,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5498.0
+    },
+    {
+      "year": 2019,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1258382.0
+    },
+    {
+      "year": 2020,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 11166.0
+    },
+    {
+      "year": 2020,
+      "driver": "Logging",
+      "tc_loss_ha": 768123.0
+    },
+    {
+      "year": 2020,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 39841.0
+    },
+    {
+      "year": 2020,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 15166.0
+    },
+    {
+      "year": 2020,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5603.0
+    },
+    {
+      "year": 2020,
+      "driver": "Wildfire",
+      "tc_loss_ha": 351274.0
+    },
+    {
+      "year": 2021,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 9075.0
+    },
+    {
+      "year": 2021,
+      "driver": "Logging",
+      "tc_loss_ha": 847726.0
+    },
+    {
+      "year": 2021,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 22771.0
+    },
+    {
+      "year": 2021,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 17693.0
+    },
+    {
+      "year": 2021,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 6574.0
+    },
+    {
+      "year": 2021,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1618428.0
+    },
+    {
+      "year": 2022,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 8181.0
+    },
+    {
+      "year": 2022,
+      "driver": "Logging",
+      "tc_loss_ha": 808092.0
+    },
+    {
+      "year": 2022,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 12301.0
+    },
+    {
+      "year": 2022,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 11504.0
+    },
+    {
+      "year": 2022,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 6808.0
+    },
+    {
+      "year": 2022,
+      "driver": "Wildfire",
+      "tc_loss_ha": 1450840.0
+    },
+    {
+      "year": 2023,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 6827.0
+    },
+    {
+      "year": 2023,
+      "driver": "Logging",
+      "tc_loss_ha": 745858.0
+    },
+    {
+      "year": 2023,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 12155.0
+    },
+    {
+      "year": 2023,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 10316.0
+    },
+    {
+      "year": 2023,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 4870.0
+    },
+    {
+      "year": 2023,
+      "driver": "Wildfire",
+      "tc_loss_ha": 7789588.0
+    },
+    {
+      "year": 2024,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 6955.0
+    },
+    {
+      "year": 2024,
+      "driver": "Logging",
+      "tc_loss_ha": 658489.0
+    },
+    {
+      "year": 2024,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 41654.0
+    },
+    {
+      "year": 2024,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 12629.0
+    },
+    {
+      "year": 2024,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 4706.0
+    },
+    {
+      "year": 2024,
+      "driver": "Wildfire",
+      "tc_loss_ha": 4440485.0
+    }
+  ],
+  "United States": [
+    {
+      "year": 2001,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 11158.0
+    },
+    {
+      "year": 2001,
+      "driver": "Logging",
+      "tc_loss_ha": 1382089.0
+    },
+    {
+      "year": 2001,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 35758.0
+    },
+    {
+      "year": 2001,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 83235.0
+    },
+    {
+      "year": 2001,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 83188.0
+    },
+    {
+      "year": 2001,
+      "driver": "Wildfire",
+      "tc_loss_ha": 338191.0
+    },
+    {
+      "year": 2002,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 10955.0
+    },
+    {
+      "year": 2002,
+      "driver": "Logging",
+      "tc_loss_ha": 1263896.0
+    },
+    {
+      "year": 2002,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 22632.0
+    },
+    {
+      "year": 2002,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 73956.0
+    },
+    {
+      "year": 2002,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 77161.0
+    },
+    {
+      "year": 2002,
+      "driver": "Wildfire",
+      "tc_loss_ha": 581184.0
+    },
+    {
+      "year": 2003,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 8660.0
+    },
+    {
+      "year": 2003,
+      "driver": "Logging",
+      "tc_loss_ha": 1073212.0
+    },
+    {
+      "year": 2003,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 19561.0
+    },
+    {
+      "year": 2003,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 61987.0
+    },
+    {
+      "year": 2003,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 71816.0
+    },
+    {
+      "year": 2003,
+      "driver": "Wildfire",
+      "tc_loss_ha": 409389.0
+    },
+    {
+      "year": 2004,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 12836.0
+    },
+    {
+      "year": 2004,
+      "driver": "Logging",
+      "tc_loss_ha": 1505258.0
+    },
+    {
+      "year": 2004,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 88819.0
+    },
+    {
+      "year": 2004,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 95708.0
+    },
+    {
+      "year": 2004,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 115641.0
+    },
+    {
+      "year": 2004,
+      "driver": "Wildfire",
+      "tc_loss_ha": 917220.0
+    },
+    {
+      "year": 2005,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 17732.0
+    },
+    {
+      "year": 2005,
+      "driver": "Logging",
+      "tc_loss_ha": 1490492.0
+    },
+    {
+      "year": 2005,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 62465.0
+    },
+    {
+      "year": 2005,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 95267.0
+    },
+    {
+      "year": 2005,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 120264.0
+    },
+    {
+      "year": 2005,
+      "driver": "Wildfire",
+      "tc_loss_ha": 896537.0
+    },
+    {
+      "year": 2006,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 16564.0
+    },
+    {
+      "year": 2006,
+      "driver": "Logging",
+      "tc_loss_ha": 1475656.0
+    },
+    {
+      "year": 2006,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 28420.0
+    },
+    {
+      "year": 2006,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 105904.0
+    },
+    {
+      "year": 2006,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 119919.0
+    },
+    {
+      "year": 2006,
+      "driver": "Wildfire",
+      "tc_loss_ha": 851498.0
+    },
+    {
+      "year": 2007,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 19374.0
+    },
+    {
+      "year": 2007,
+      "driver": "Logging",
+      "tc_loss_ha": 1488421.0
+    },
+    {
+      "year": 2007,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 80564.0
+    },
+    {
+      "year": 2007,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 111624.0
+    },
+    {
+      "year": 2007,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 105388.0
+    },
+    {
+      "year": 2007,
+      "driver": "Wildfire",
+      "tc_loss_ha": 620719.0
+    },
+    {
+      "year": 2008,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 18249.0
+    },
+    {
+      "year": 2008,
+      "driver": "Logging",
+      "tc_loss_ha": 1483701.0
+    },
+    {
+      "year": 2008,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 48131.0
+    },
+    {
+      "year": 2008,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 100520.0
+    },
+    {
+      "year": 2008,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 76123.0
+    },
+    {
+      "year": 2008,
+      "driver": "Wildfire",
+      "tc_loss_ha": 478858.0
+    },
+    {
+      "year": 2009,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 14838.0
+    },
+    {
+      "year": 2009,
+      "driver": "Logging",
+      "tc_loss_ha": 1139405.0
+    },
+    {
+      "year": 2009,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 31398.0
+    },
+    {
+      "year": 2009,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 86333.0
+    },
+    {
+      "year": 2009,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 47057.0
+    },
+    {
+      "year": 2009,
+      "driver": "Wildfire",
+      "tc_loss_ha": 283620.0
+    },
+    {
+      "year": 2010,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 16142.0
+    },
+    {
+      "year": 2010,
+      "driver": "Logging",
+      "tc_loss_ha": 1338998.0
+    },
+    {
+      "year": 2010,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 46964.0
+    },
+    {
+      "year": 2010,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 97052.0
+    },
+    {
+      "year": 2010,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 52754.0
+    },
+    {
+      "year": 2010,
+      "driver": "Wildfire",
+      "tc_loss_ha": 607837.0
+    },
+    {
+      "year": 2011,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 15309.0
+    },
+    {
+      "year": 2011,
+      "driver": "Logging",
+      "tc_loss_ha": 1192066.0
+    },
+    {
+      "year": 2011,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 45834.0
+    },
+    {
+      "year": 2011,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 93825.0
+    },
+    {
+      "year": 2011,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 46305.0
+    },
+    {
+      "year": 2011,
+      "driver": "Wildfire",
+      "tc_loss_ha": 263582.0
+    },
+    {
+      "year": 2012,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 17047.0
+    },
+    {
+      "year": 2012,
+      "driver": "Logging",
+      "tc_loss_ha": 1371673.0
+    },
+    {
+      "year": 2012,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 26285.0
+    },
+    {
+      "year": 2012,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 121882.0
+    },
+    {
+      "year": 2012,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 53185.0
+    },
+    {
+      "year": 2012,
+      "driver": "Wildfire",
+      "tc_loss_ha": 362001.0
+    },
+    {
+      "year": 2013,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 9874.0
+    },
+    {
+      "year": 2013,
+      "driver": "Logging",
+      "tc_loss_ha": 1185001.0
+    },
+    {
+      "year": 2013,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 20129.0
+    },
+    {
+      "year": 2013,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 72541.0
+    },
+    {
+      "year": 2013,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 36849.0
+    },
+    {
+      "year": 2013,
+      "driver": "Wildfire",
+      "tc_loss_ha": 399300.0
+    },
+    {
+      "year": 2014,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 13181.0
+    },
+    {
+      "year": 2014,
+      "driver": "Logging",
+      "tc_loss_ha": 1290996.0
+    },
+    {
+      "year": 2014,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 22002.0
+    },
+    {
+      "year": 2014,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 87388.0
+    },
+    {
+      "year": 2014,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 48247.0
+    },
+    {
+      "year": 2014,
+      "driver": "Wildfire",
+      "tc_loss_ha": 265169.0
+    },
+    {
+      "year": 2015,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 10880.0
+    },
+    {
+      "year": 2015,
+      "driver": "Logging",
+      "tc_loss_ha": 1203367.0
+    },
+    {
+      "year": 2015,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 12238.0
+    },
+    {
+      "year": 2015,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 73804.0
+    },
+    {
+      "year": 2015,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 46643.0
+    },
+    {
+      "year": 2015,
+      "driver": "Wildfire",
+      "tc_loss_ha": 939205.0
+    },
+    {
+      "year": 2016,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 13978.0
+    },
+    {
+      "year": 2016,
+      "driver": "Logging",
+      "tc_loss_ha": 1430017.0
+    },
+    {
+      "year": 2016,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 16397.0
+    },
+    {
+      "year": 2016,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 98162.0
+    },
+    {
+      "year": 2016,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 66061.0
+    },
+    {
+      "year": 2016,
+      "driver": "Wildfire",
+      "tc_loss_ha": 634659.0
+    },
+    {
+      "year": 2017,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 15175.0
+    },
+    {
+      "year": 2017,
+      "driver": "Logging",
+      "tc_loss_ha": 1506292.0
+    },
+    {
+      "year": 2017,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 43293.0
+    },
+    {
+      "year": 2017,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 95850.0
+    },
+    {
+      "year": 2017,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 74848.0
+    },
+    {
+      "year": 2017,
+      "driver": "Wildfire",
+      "tc_loss_ha": 570822.0
+    },
+    {
+      "year": 2018,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 13615.0
+    },
+    {
+      "year": 2018,
+      "driver": "Logging",
+      "tc_loss_ha": 1340633.0
+    },
+    {
+      "year": 2018,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 35900.0
+    },
+    {
+      "year": 2018,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 72293.0
+    },
+    {
+      "year": 2018,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 61073.0
+    },
+    {
+      "year": 2018,
+      "driver": "Wildfire",
+      "tc_loss_ha": 565444.0
+    },
+    {
+      "year": 2019,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 11531.0
+    },
+    {
+      "year": 2019,
+      "driver": "Logging",
+      "tc_loss_ha": 1287317.0
+    },
+    {
+      "year": 2019,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 25718.0
+    },
+    {
+      "year": 2019,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 60599.0
+    },
+    {
+      "year": 2019,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 58433.0
+    },
+    {
+      "year": 2019,
+      "driver": "Wildfire",
+      "tc_loss_ha": 662813.0
+    },
+    {
+      "year": 2020,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 10125.0
+    },
+    {
+      "year": 2020,
+      "driver": "Logging",
+      "tc_loss_ha": 1144891.0
+    },
+    {
+      "year": 2020,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 11835.0
+    },
+    {
+      "year": 2020,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 51709.0
+    },
+    {
+      "year": 2020,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 57255.0
+    },
+    {
+      "year": 2020,
+      "driver": "Wildfire",
+      "tc_loss_ha": 687668.0
+    },
+    {
+      "year": 2021,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 9335.0
+    },
+    {
+      "year": 2021,
+      "driver": "Logging",
+      "tc_loss_ha": 1039150.0
+    },
+    {
+      "year": 2021,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 25484.0
+    },
+    {
+      "year": 2021,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 46495.0
+    },
+    {
+      "year": 2021,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 58183.0
+    },
+    {
+      "year": 2021,
+      "driver": "Wildfire",
+      "tc_loss_ha": 862273.0
+    },
+    {
+      "year": 2022,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 10865.0
+    },
+    {
+      "year": 2022,
+      "driver": "Logging",
+      "tc_loss_ha": 1087404.0
+    },
+    {
+      "year": 2022,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 15841.0
+    },
+    {
+      "year": 2022,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 46541.0
+    },
+    {
+      "year": 2022,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 62458.0
+    },
+    {
+      "year": 2022,
+      "driver": "Wildfire",
+      "tc_loss_ha": 978021.0
+    },
+    {
+      "year": 2023,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 11600.0
+    },
+    {
+      "year": 2023,
+      "driver": "Logging",
+      "tc_loss_ha": 957392.0
+    },
+    {
+      "year": 2023,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 12922.0
+    },
+    {
+      "year": 2023,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 48458.0
+    },
+    {
+      "year": 2023,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 49123.0
+    },
+    {
+      "year": 2023,
+      "driver": "Wildfire",
+      "tc_loss_ha": 301854.0
+    },
+    {
+      "year": 2024,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 8477.0
+    },
+    {
+      "year": 2024,
+      "driver": "Logging",
+      "tc_loss_ha": 944879.0
+    },
+    {
+      "year": 2024,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 13723.0
+    },
+    {
+      "year": 2024,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 47200.0
+    },
+    {
+      "year": 2024,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 49343.0
+    },
+    {
+      "year": 2024,
+      "driver": "Wildfire",
+      "tc_loss_ha": 530978.0
+    }
+  ],
+  "Indonesia": [
+    {
+      "year": 2001,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 9527.0
+    },
+    {
+      "year": 2001,
+      "driver": "Logging",
+      "tc_loss_ha": 97144.0
+    },
+    {
+      "year": 2001,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 6508.0
+    },
+    {
+      "year": 2001,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 556142.0
+    },
+    {
+      "year": 2001,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 2670.0
+    },
+    {
+      "year": 2001,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 56784.0
+    },
+    {
+      "year": 2001,
+      "driver": "Wildfire",
+      "tc_loss_ha": 12698.0
+    },
+    {
+      "year": 2002,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 12482.0
+    },
+    {
+      "year": 2002,
+      "driver": "Logging",
+      "tc_loss_ha": 112056.0
+    },
+    {
+      "year": 2002,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 10503.0
+    },
+    {
+      "year": 2002,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 603239.0
+    },
+    {
+      "year": 2002,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 4005.0
+    },
+    {
+      "year": 2002,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 68011.0
+    },
+    {
+      "year": 2002,
+      "driver": "Wildfire",
+      "tc_loss_ha": 42454.0
+    },
+    {
+      "year": 2003,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 10791.0
+    },
+    {
+      "year": 2003,
+      "driver": "Logging",
+      "tc_loss_ha": 63909.0
+    },
+    {
+      "year": 2003,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 7034.0
+    },
+    {
+      "year": 2003,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 334843.0
+    },
+    {
+      "year": 2003,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 1725.0
+    },
+    {
+      "year": 2003,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 38133.0
+    },
+    {
+      "year": 2003,
+      "driver": "Wildfire",
+      "tc_loss_ha": 86888.0
+    },
+    {
+      "year": 2004,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 20936.0
+    },
+    {
+      "year": 2004,
+      "driver": "Logging",
+      "tc_loss_ha": 180231.0
+    },
+    {
+      "year": 2004,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 9662.0
+    },
+    {
+      "year": 2004,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 960149.0
+    },
+    {
+      "year": 2004,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 4871.0
+    },
+    {
+      "year": 2004,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 74815.0
+    },
+    {
+      "year": 2004,
+      "driver": "Wildfire",
+      "tc_loss_ha": 35784.0
+    },
+    {
+      "year": 2005,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 19726.0
+    },
+    {
+      "year": 2005,
+      "driver": "Logging",
+      "tc_loss_ha": 147528.0
+    },
+    {
+      "year": 2005,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 7098.0
+    },
+    {
+      "year": 2005,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 902556.0
+    },
+    {
+      "year": 2005,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 4839.0
+    },
+    {
+      "year": 2005,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 52013.0
+    },
+    {
+      "year": 2005,
+      "driver": "Wildfire",
+      "tc_loss_ha": 46783.0
+    },
+    {
+      "year": 2006,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 21398.0
+    },
+    {
+      "year": 2006,
+      "driver": "Logging",
+      "tc_loss_ha": 143411.0
+    },
+    {
+      "year": 2006,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 8858.0
+    },
+    {
+      "year": 2006,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1142890.0
+    },
+    {
+      "year": 2006,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5389.0
+    },
+    {
+      "year": 2006,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 72518.0
+    },
+    {
+      "year": 2006,
+      "driver": "Wildfire",
+      "tc_loss_ha": 36359.0
+    },
+    {
+      "year": 2007,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 25771.0
+    },
+    {
+      "year": 2007,
+      "driver": "Logging",
+      "tc_loss_ha": 179590.0
+    },
+    {
+      "year": 2007,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 9689.0
+    },
+    {
+      "year": 2007,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 976105.0
+    },
+    {
+      "year": 2007,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 4731.0
+    },
+    {
+      "year": 2007,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 48808.0
+    },
+    {
+      "year": 2007,
+      "driver": "Wildfire",
+      "tc_loss_ha": 140931.0
+    },
+    {
+      "year": 2008,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 23628.0
+    },
+    {
+      "year": 2008,
+      "driver": "Logging",
+      "tc_loss_ha": 179611.0
+    },
+    {
+      "year": 2008,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 6236.0
+    },
+    {
+      "year": 2008,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1100036.0
+    },
+    {
+      "year": 2008,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 4701.0
+    },
+    {
+      "year": 2008,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 54057.0
+    },
+    {
+      "year": 2008,
+      "driver": "Wildfire",
+      "tc_loss_ha": 26168.0
+    },
+    {
+      "year": 2009,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 41016.0
+    },
+    {
+      "year": 2009,
+      "driver": "Logging",
+      "tc_loss_ha": 157667.0
+    },
+    {
+      "year": 2009,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 15508.0
+    },
+    {
+      "year": 2009,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1581538.0
+    },
+    {
+      "year": 2009,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 9424.0
+    },
+    {
+      "year": 2009,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 82773.0
+    },
+    {
+      "year": 2009,
+      "driver": "Wildfire",
+      "tc_loss_ha": 54006.0
+    },
+    {
+      "year": 2010,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 23684.0
+    },
+    {
+      "year": 2010,
+      "driver": "Logging",
+      "tc_loss_ha": 184423.0
+    },
+    {
+      "year": 2010,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 8310.0
+    },
+    {
+      "year": 2010,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 979392.0
+    },
+    {
+      "year": 2010,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 4698.0
+    },
+    {
+      "year": 2010,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 42802.0
+    },
+    {
+      "year": 2010,
+      "driver": "Wildfire",
+      "tc_loss_ha": 33309.0
+    },
+    {
+      "year": 2011,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 38340.0
+    },
+    {
+      "year": 2011,
+      "driver": "Logging",
+      "tc_loss_ha": 199412.0
+    },
+    {
+      "year": 2011,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 9979.0
+    },
+    {
+      "year": 2011,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1201726.0
+    },
+    {
+      "year": 2011,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5820.0
+    },
+    {
+      "year": 2011,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 48196.0
+    },
+    {
+      "year": 2011,
+      "driver": "Wildfire",
+      "tc_loss_ha": 36973.0
+    },
+    {
+      "year": 2012,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 60455.0
+    },
+    {
+      "year": 2012,
+      "driver": "Logging",
+      "tc_loss_ha": 224653.0
+    },
+    {
+      "year": 2012,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 16682.0
+    },
+    {
+      "year": 2012,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1790526.0
+    },
+    {
+      "year": 2012,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 8851.0
+    },
+    {
+      "year": 2012,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 73039.0
+    },
+    {
+      "year": 2012,
+      "driver": "Wildfire",
+      "tc_loss_ha": 78872.0
+    },
+    {
+      "year": 2013,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 24943.0
+    },
+    {
+      "year": 2013,
+      "driver": "Logging",
+      "tc_loss_ha": 114873.0
+    },
+    {
+      "year": 2013,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 5605.0
+    },
+    {
+      "year": 2013,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 900467.0
+    },
+    {
+      "year": 2013,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 2865.0
+    },
+    {
+      "year": 2013,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 53056.0
+    },
+    {
+      "year": 2013,
+      "driver": "Wildfire",
+      "tc_loss_ha": 35340.0
+    },
+    {
+      "year": 2014,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 41299.0
+    },
+    {
+      "year": 2014,
+      "driver": "Logging",
+      "tc_loss_ha": 166016.0
+    },
+    {
+      "year": 2014,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 14789.0
+    },
+    {
+      "year": 2014,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1410073.0
+    },
+    {
+      "year": 2014,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 6440.0
+    },
+    {
+      "year": 2014,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 99843.0
+    },
+    {
+      "year": 2014,
+      "driver": "Wildfire",
+      "tc_loss_ha": 152202.0
+    },
+    {
+      "year": 2015,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 35198.0
+    },
+    {
+      "year": 2015,
+      "driver": "Logging",
+      "tc_loss_ha": 157002.0
+    },
+    {
+      "year": 2015,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 18780.0
+    },
+    {
+      "year": 2015,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1127747.0
+    },
+    {
+      "year": 2015,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5789.0
+    },
+    {
+      "year": 2015,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 112257.0
+    },
+    {
+      "year": 2015,
+      "driver": "Wildfire",
+      "tc_loss_ha": 286901.0
+    },
+    {
+      "year": 2016,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 45075.0
+    },
+    {
+      "year": 2016,
+      "driver": "Logging",
+      "tc_loss_ha": 178093.0
+    },
+    {
+      "year": 2016,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 25365.0
+    },
+    {
+      "year": 2016,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1308823.0
+    },
+    {
+      "year": 2016,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 7169.0
+    },
+    {
+      "year": 2016,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 129051.0
+    },
+    {
+      "year": 2016,
+      "driver": "Wildfire",
+      "tc_loss_ha": 725432.0
+    },
+    {
+      "year": 2017,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 29010.0
+    },
+    {
+      "year": 2017,
+      "driver": "Logging",
+      "tc_loss_ha": 126113.0
+    },
+    {
+      "year": 2017,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 14872.0
+    },
+    {
+      "year": 2017,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 967856.0
+    },
+    {
+      "year": 2017,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 6662.0
+    },
+    {
+      "year": 2017,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 109454.0
+    },
+    {
+      "year": 2017,
+      "driver": "Wildfire",
+      "tc_loss_ha": 43657.0
+    },
+    {
+      "year": 2018,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 36320.0
+    },
+    {
+      "year": 2018,
+      "driver": "Logging",
+      "tc_loss_ha": 129413.0
+    },
+    {
+      "year": 2018,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 13175.0
+    },
+    {
+      "year": 2018,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 896465.0
+    },
+    {
+      "year": 2018,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 6003.0
+    },
+    {
+      "year": 2018,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 96863.0
+    },
+    {
+      "year": 2018,
+      "driver": "Wildfire",
+      "tc_loss_ha": 39086.0
+    },
+    {
+      "year": 2019,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 34271.0
+    },
+    {
+      "year": 2019,
+      "driver": "Logging",
+      "tc_loss_ha": 132639.0
+    },
+    {
+      "year": 2019,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 14349.0
+    },
+    {
+      "year": 2019,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 817833.0
+    },
+    {
+      "year": 2019,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5859.0
+    },
+    {
+      "year": 2019,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 87564.0
+    },
+    {
+      "year": 2019,
+      "driver": "Wildfire",
+      "tc_loss_ha": 82901.0
+    },
+    {
+      "year": 2020,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 26702.0
+    },
+    {
+      "year": 2020,
+      "driver": "Logging",
+      "tc_loss_ha": 101618.0
+    },
+    {
+      "year": 2020,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 9595.0
+    },
+    {
+      "year": 2020,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 664350.0
+    },
+    {
+      "year": 2020,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 3741.0
+    },
+    {
+      "year": 2020,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 77412.0
+    },
+    {
+      "year": 2020,
+      "driver": "Wildfire",
+      "tc_loss_ha": 76855.0
+    },
+    {
+      "year": 2021,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 27257.0
+    },
+    {
+      "year": 2021,
+      "driver": "Logging",
+      "tc_loss_ha": 80322.0
+    },
+    {
+      "year": 2021,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 9183.0
+    },
+    {
+      "year": 2021,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 622026.0
+    },
+    {
+      "year": 2021,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 3355.0
+    },
+    {
+      "year": 2021,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 68883.0
+    },
+    {
+      "year": 2021,
+      "driver": "Wildfire",
+      "tc_loss_ha": 28666.0
+    },
+    {
+      "year": 2022,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 28879.0
+    },
+    {
+      "year": 2022,
+      "driver": "Logging",
+      "tc_loss_ha": 81960.0
+    },
+    {
+      "year": 2022,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 9561.0
+    },
+    {
+      "year": 2022,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 664304.0
+    },
+    {
+      "year": 2022,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 3202.0
+    },
+    {
+      "year": 2022,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 66953.0
+    },
+    {
+      "year": 2022,
+      "driver": "Wildfire",
+      "tc_loss_ha": 28864.0
+    },
+    {
+      "year": 2023,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 47455.0
+    },
+    {
+      "year": 2023,
+      "driver": "Logging",
+      "tc_loss_ha": 96124.0
+    },
+    {
+      "year": 2023,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 10132.0
+    },
+    {
+      "year": 2023,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 1074925.0
+    },
+    {
+      "year": 2023,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 5888.0
+    },
+    {
+      "year": 2023,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 92144.0
+    },
+    {
+      "year": 2023,
+      "driver": "Wildfire",
+      "tc_loss_ha": 67934.0
+    },
+    {
+      "year": 2024,
+      "driver": "Hard commodities",
+      "tc_loss_ha": 31986.0
+    },
+    {
+      "year": 2024,
+      "driver": "Logging",
+      "tc_loss_ha": 95533.0
+    },
+    {
+      "year": 2024,
+      "driver": "Other natural disturbances",
+      "tc_loss_ha": 9762.0
+    },
+    {
+      "year": 2024,
+      "driver": "Permanent agriculture",
+      "tc_loss_ha": 845360.0
+    },
+    {
+      "year": 2024,
+      "driver": "Settlements & Infrastructure",
+      "tc_loss_ha": 3258.0
+    },
+    {
+      "year": 2024,
+      "driver": "Shifting cultivation",
+      "tc_loss_ha": 81596.0
+    },
+    {
+      "year": 2024,
+      "driver": "Wildfire",
+      "tc_loss_ha": 51984.0
+    }
+  ]
+}

@@ -1,0 +1,1277 @@
+{
+  "ABW": {
+    "name": "Aruba",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.023
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.284
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.0
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.25
+      }
+    ]
+  },
+  "AFG": {
+    "name": "Afghanistan",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.019
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.006
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.6
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.768
+      }
+    ]
+  },
+  "AGO": {
+    "name": "Angola",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.534
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.022
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.3
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.419
+      }
+    ]
+  },
+  "ALB": {
+    "name": "Albania",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.288
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.075
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.376
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.262
+      }
+    ]
+  },
+  "AND": {
+    "name": "Andorra",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.34
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.467
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.011
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.151
+      }
+    ]
+  },
+  "ARG": {
+    "name": "Argentina",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.104
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.107
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.127
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.248
+      }
+    ]
+  },
+  "ARM": {
+    "name": "Armenia",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.116
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.053
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.227
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.51
+      }
+    ]
+  },
+  "ASM": {
+    "name": "American Samoa",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.857
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.181
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.1
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.112
+      }
+    ]
+  },
+  "ATG": {
+    "name": "Antigua and Barbuda",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.185
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.192
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.046
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.328
+      }
+    ]
+  },
+  "AUS": {
+    "name": "Australia",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.174
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.65
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.04
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.138
+      }
+    ]
+  },
+  "AUT": {
+    "name": "Austria",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.471
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.609
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.021
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.182
+      }
+    ]
+  },
+  "AZE": {
+    "name": "Azerbaijan",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.137
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.053
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.135
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.362
+      }
+    ]
+  },
+  "BDI": {
+    "name": "Burundi",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.109
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.003
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.611
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.494
+      }
+    ]
+  },
+  "BEL": {
+    "name": "Belgium",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.226
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.574
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.014
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.187
+      }
+    ]
+  },
+  "BEN": {
+    "name": "Benin",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.278
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.015
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.542
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.851
+      }
+    ]
+  },
+  "BFA": {
+    "name": "Burkina Faso",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.227
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.01
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.358
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.975
+      }
+    ]
+  },
+  "BGD": {
+    "name": "Bangladesh",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.145
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.028
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.24
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.706
+      }
+    ]
+  },
+  "BGR": {
+    "name": "Bulgaria",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.359
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.135
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.069
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.286
+      }
+    ]
+  },
+  "BHR": {
+    "name": "Bahrain",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.009
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.304
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.006
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.975
+      }
+    ]
+  },
+  "BHS": {
+    "name": "Bahamas, The",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.509
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.327
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.016
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.316
+      }
+    ]
+  },
+  "BIH": {
+    "name": "Bosnia and Herzegovina",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.427
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.077
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.118
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.443
+      }
+    ]
+  },
+  "BLR": {
+    "name": "Belarus",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.432
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.082
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.142
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.243
+      }
+    ]
+  },
+  "BLZ": {
+    "name": "Belize",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.56
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.065
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.167
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.478
+      }
+    ]
+  },
+  "BMU": {
+    "name": "Bermuda",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.185
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 1
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.005
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.122
+      }
+    ]
+  },
+  "BOL": {
+    "name": "Bolivia",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.469
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.045
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.182
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.381
+      }
+    ]
+  },
+  "BRA": {
+    "name": "Brazil",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.594
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.088
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.114
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.203
+      }
+    ]
+  },
+  "BRB": {
+    "name": "Barbados",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.147
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.24
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.062
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.396
+      }
+    ]
+  },
+  "BRN": {
+    "name": "Brunei Darussalam",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.721
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.335
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.024
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.127
+      }
+    ]
+  },
+  "BTN": {
+    "name": "Bhutan",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.714
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.04
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.314
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.399
+      }
+    ]
+  },
+  "BWA": {
+    "name": "Botswana",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.269
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.079
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.044
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.315
+      }
+    ]
+  },
+  "CAF": {
+    "name": "Central African Republic",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.358
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.006
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.59
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.574
+      }
+    ]
+  },
+  "CAN": {
+    "name": "Canada",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.387
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.544
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.037
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.109
+      }
+    ]
+  },
+  "CHI": {
+    "name": "Channel Islands",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.052
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.71
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.013
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.25
+      }
+    ]
+  },
+  "CHL": {
+    "name": "Chile",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.245
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.164
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.081
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.388
+      }
+    ]
+  },
+  "CHN": {
+    "name": "China",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.234
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.133
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.151
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.58
+      }
+    ]
+  },
+  "CIV": {
+    "name": "Cote d'Ivoire",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.089
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.027
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.339
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.825
+      }
+    ]
+  },
+  "CMR": {
+    "name": "Cameroon",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.43
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.019
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.35
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.664
+      }
+    ]
+  },
+  "COD": {
+    "name": "Congo, Dem. Rep.",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.556
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.006
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.275
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.444
+      }
+    ]
+  },
+  "COG": {
+    "name": "Congo, Rep.",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.643
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.025
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.214
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.476
+      }
+    ]
+  },
+  "COL": {
+    "name": "Colombia",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.533
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.067
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.15
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.236
+      }
+    ]
+  },
+  "COM": {
+    "name": "Comoros",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.177
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.019
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.716
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.199
+      }
+    ]
+  },
+  "CPV": {
+    "name": "Cabo Verde",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.113
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.044
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.124
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.705
+      }
+    ]
+  },
+  "CRI": {
+    "name": "Costa Rica",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.594
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.155
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.087
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.238
+      }
+    ]
+  },
+  "CUB": {
+    "name": "Cuba",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.312
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.12
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.055
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.354
+      }
+    ]
+  },
+  "CUW": {
+    "name": "Curacao",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.002
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.204
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.005
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.25
+      }
+    ]
+  },
+  "CYM": {
+    "name": "Cayman Islands",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.53
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 1
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.009
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.25
+      }
+    ]
+  },
+  "DZA": {
+    "name": "Algeria",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.008
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.047
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.257
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.426
+      }
+    ]
+  },
+  "HRV": {
+    "name": "Croatia",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.347
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.185
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.063
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.269
+      }
+    ]
+  },
+  "KHM": {
+    "name": "Cambodia",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.457
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.026
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.341
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.402
+      }
+    ]
+  },
+  "TCD": {
+    "name": "Chad",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.034
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.011
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.814
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.819
+      }
+    ]
+  },
+  "VGB": {
+    "name": "British Virgin Islands",
+    "metrics": [
+      {
+        "axis": "Erdő (%)",
+        "value": 0.241
+      },
+      {
+        "axis": "Gazdaság",
+        "value": 0.013
+      },
+      {
+        "axis": "Agrár-függőség",
+        "value": 0.1
+      },
+      {
+        "axis": "CO2 lábnyom",
+        "value": 0.025
+      },
+      {
+        "axis": "Klíma-kitettség",
+        "value": 0.25
+      }
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+:root {
+    --bg: #0a0908;
+    --card-bg: #161512;
+    --accent: #e85d04;   /* Meleg narancs */
+    --accent-soft: #dc2f02; /* Mélyebb vörösréz */
+    --text: #f8f9fa;
+    --muted: #a4a4a4;
+    --border: #2b2926;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Outfit', sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Lágy háttérvilágítás a sarokban */
+.ambient-glow {
+    position: fixed;
+    top: -10%;
+    right: -10%;
+    width: 40vw;
+    height: 40vw;
+    background: radial-gradient(circle, rgba(232, 93, 4, 0.08) 0%, rgba(10, 9, 8, 0) 70%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Navigáció */
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 3rem;
+    border-bottom: 1px solid var(--border);
+    background: rgba(10, 9, 8, 0.8);
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-size: 1.2rem;
+}
+
+.highlight { color: var(--accent); }
+
+.nav-metrics { display: flex; gap: 2rem; font-family: 'Space Mono', monospace; font-size: 0.8rem; }
+
+.value { color: var(--accent); }
+.status-ok { color: #80ed99; }
+
+/* Dashboard Elrendezés */
+.dashboard {
+    position: relative;
+    z-index: 1;
+    padding: 2rem 3rem;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.main-header h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin: 0;
+    background: linear-gradient(to right, #fff, #ffba08);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.main-header p { color: var(--muted); margin-bottom: 3rem; }
+
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.hero-chart { grid-column: span 2; }
+
+/* Kártya stílus díszítéssel */
+.chart-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.chart-card::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 2px;
+    background: linear-gradient(90deg, transparent, var(--accent), transparent);
+    opacity: 0.3;
+}
+
+.chart-card:hover {
+    border-color: var(--accent);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.card-inner { padding: 1.5rem; }
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+.title {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.tag {
+    font-size: 0.7rem;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.canvas { min-height: 350px; width: 100%; }
+
+#viz-radar {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    min-height: 500px;
+}
+
+.vega-bind {
+    color: #888;
+    font-family: 'Outfit', sans-serif;
+    font-size: 14px;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.vega-bind input[type="range"] {
+    accent-color: #ff4d00; /* A Terra Burning narancs színe */
+    cursor: pointer;
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terra Burning | Global Fire Monitor</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Space+Mono&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="ambient-glow"></div>
+
+    <nav class="top-nav">
+        <div class="logo">TERRA<span class="highlight">BURNING</span></div>
+        <div class="nav-metrics">
+            <div class="metric"><span class="label">GLOBAL TEMP:</span> <span class="value">+1.2°C</span></div>
+            <div class="metric"><span class="label">SYSTEM STATUS:</span> <span class="value status-ok">ACTIVE</span></div>
+        </div>
+    </nav>
+
+    <main class="dashboard">
+        <header class="main-header">
+            <h1>Globális Erdőveszteségi Obszervatórium</h1>
+            <p>Az utóbbi 20 évben bekövetkezett erdőveszteség okainak és statisztikáinak elemzése</p>
+        </header>
+
+        <div class="chart-grid">
+            <section class="chart-card hero-chart">
+    <div class="card-inner">
+        <div class="card-header">
+            <span class="title">Erdőborítottság Változása (2000-2021)</span>
+            <span class="tag">World Bank Data</span>
+        </div>
+        <div id="viz-map" class="canvas"></div>
+    </div>
+</section>
+
+            <section class="chart-card">
+                <div class="card-inner">
+                    <div class="card-header"><span class="title">Éves Trendek</span></div>
+                    <div id="viz-area" class="canvas"></div>
+                </div>
+            </section>
+
+            <section class="chart-card">
+                <div class="card-inner">
+                    <div class="card-header"><span class="title">Erdőveszteség okainak eloszlása</span></div>
+                    <div id="viz-season" class="canvas"></div>
+                </div>
+            </section>
+
+            <section class="chart-card">
+                <div class="card-inner">
+                    <div class="card-header"><span class="title">Erdőborítottság mértéke a fejenkénti GDP függvényében</span></div>
+                    <div id="viz-scatter" class="canvas"></div>
+                </div>
+            </section>
+
+           <section class="chart-card">
+    <div class="card-inner">
+        <div class="card-header">
+            <span class="title">Erdőveszteség dinamikája</span>
+            <select id="country-selector" class="custom-select">
+                </select>
+        </div>
+        <div id="viz-stacked" class="canvas"></div>
+    </div>
+</section>
+
+            <section class="chart-card hero-chart">
+                <div class="card-inner">
+                    <div class="card-header">
+                        <span class="title">Médiavisszhang: Erdőtüzek a hírekben</span>
+                        <span class="tag">Regional News Exposure</span>
+                    </div>
+                    <div id="viz-media" class="canvas"></div>
+                </div>
+            </section>
+          </div>
+    <script src="script.js"></script>
+</body>
+</html>
